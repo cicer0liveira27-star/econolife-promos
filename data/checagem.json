@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-28T21:30:20Z",
+ "quando": "2026-11-28T21:45:20Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
- "ofertas": 37,
- "fotos": 37,
- "alertas": 1,
+ "ofertas": 36,
+ "fotos": 36,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -25,8 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 16,
-   "barradasNaTrava": 2
+   "ofertas": 15
   },
   "microondas": {
    "modelos": 1,
@@ -47,7 +46,7 @@
   "lava-loucas": {
    "hits": 39,
    "combinam": 17,
-   "ofertas": 22
+   "ofertas": 21
   },
   "iphone-16-lacrado": {
    "hits": 12,
@@ -68,12 +67,13 @@
   "bi-cama-solteiro": {
    "hits": 27,
    "combinam": 27,
-   "ofertas": 13
+   "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 40,
+   "hits": 41,
    "combinam": 5,
-   "ofertas": 14
+   "ofertas": 17,
+   "barradasNaTrava": 2
   }
  },
  "pc": {
