@@ -1,5 +1,5 @@
 {
- "quando": "2026-11-28T20:45:15Z",
+ "quando": "2026-11-28T21:00:25Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
@@ -25,7 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 14,
+   "ofertas": 15,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -47,7 +47,7 @@
   "lava-loucas": {
    "hits": 39,
    "combinam": 17,
-   "ofertas": 24
+   "ofertas": 22
   },
   "iphone-16-lacrado": {
    "hits": 12,
@@ -61,8 +61,8 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 92,
-   "combinam": 68,
+   "hits": 90,
+   "combinam": 67,
    "ofertas": 22
   },
   "bi-cama-solteiro": {
@@ -74,7 +74,7 @@
    "hits": 41,
    "combinam": 6,
    "ofertas": 19,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   }
  },
  "pc": {
