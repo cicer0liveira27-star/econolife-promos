@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-28T22:45:17Z",
+ "quando": "2026-11-28T23:00:25Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
  "ofertas": 36,
  "fotos": 36,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -39,13 +39,13 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 36,
+   "hits": 37,
    "combinam": 4,
    "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 39,
-   "combinam": 17,
+   "hits": 38,
+   "combinam": 16,
    "ofertas": 21
   },
   "iphone-16-lacrado": {
@@ -60,8 +60,8 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 92,
-   "combinam": 67,
+   "hits": 93,
+   "combinam": 68,
    "ofertas": 22
   },
   "bi-cama-solteiro": {
