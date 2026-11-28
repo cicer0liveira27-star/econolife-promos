@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-28T23:30:20Z",
+ "quando": "2026-11-28T23:45:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
- "ofertas": 38,
- "fotos": 38,
- "alertas": 1,
+ "ofertas": 36,
+ "fotos": 36,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -25,7 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 13
+   "ofertas": 15
   },
   "microondas": {
    "modelos": 1,
@@ -60,7 +60,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 93,
+   "hits": 92,
    "combinam": 67,
    "ofertas": 22
   },
@@ -70,9 +70,9 @@
    "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 39,
-   "combinam": 4,
-   "ofertas": 20,
+   "hits": 40,
+   "combinam": 5,
+   "ofertas": 19,
    "barradasNaTrava": 2
   }
  },
