@@ -1,7 +1,7 @@
 {
- "quando": "2026-11-29T08:45:16Z",
+ "quando": "2026-11-29T08:53:08Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 66,
+ "buscas": 67,
  "paginas": 61,
  "ofertas": 39,
  "fotos": 39,
@@ -14,11 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 500: Internal Server Error"
   },
   {
    "produto": "cooktop-4-bocas-a-gas",
@@ -69,15 +64,14 @@
    "ofertas": 21
   },
   "bi-cama-solteiro": {
-   "hits": 26,
-   "combinam": 26,
+   "hits": 28,
+   "combinam": 28,
    "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 39,
-   "combinam": 5,
-   "ofertas": 20,
-   "barradasNaTrava": 1
+   "hits": 40,
+   "combinam": 4,
+   "ofertas": 17
   }
  },
  "pc": {
