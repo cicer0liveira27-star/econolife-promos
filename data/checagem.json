@@ -1,10 +1,10 @@
 {
- "quando": "2026-11-29T11:30:23Z",
+ "quando": "2026-11-29T11:45:34Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
- "paginas": 65,
- "ofertas": 39,
- "fotos": 39,
+ "paginas": 61,
+ "ofertas": 38,
+ "fotos": 38,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -59,20 +59,20 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 92,
+   "hits": 91,
    "combinam": 67,
    "ofertas": 21
   },
   "bi-cama-solteiro": {
    "hits": 26,
    "combinam": 26,
-   "ofertas": 11
+   "ofertas": 14
   },
   "fogao-4-bocas": {
-   "hits": 40,
+   "hits": 39,
    "combinam": 5,
-   "ofertas": 17,
-   "barradasNaTrava": 1
+   "ofertas": 20,
+   "barradasNaTrava": 2
   }
  },
  "pc": {
