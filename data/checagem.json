@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-29T13:00:26Z",
+ "quando": "2026-11-29T13:15:23Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
- "paginas": 65,
- "ofertas": 39,
- "fotos": 39,
- "alertas": 0,
+ "paginas": 62,
+ "ofertas": 36,
+ "fotos": 36,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -45,7 +45,7 @@
   "lava-loucas": {
    "hits": 38,
    "combinam": 16,
-   "ofertas": 23
+   "ofertas": 21
   },
   "iphone-16-lacrado": {
    "hits": 12,
@@ -59,7 +59,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 95,
+   "hits": 92,
    "combinam": 68,
    "ofertas": 21
   },
@@ -69,10 +69,10 @@
    "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 39,
-   "combinam": 4,
-   "ofertas": 20,
-   "barradasNaTrava": 1
+   "hits": 40,
+   "combinam": 5,
+   "ofertas": 19,
+   "barradasNaTrava": 2
   }
  },
  "pc": {
