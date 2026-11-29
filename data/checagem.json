@@ -1,10 +1,10 @@
 {
- "quando": "2026-11-29T02:45:17Z",
+ "quando": "2026-11-29T03:00:24Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
- "ofertas": 39,
- "fotos": 39,
+ "ofertas": 40,
+ "fotos": 40,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -25,7 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 15
+   "ofertas": 14
   },
   "microondas": {
    "modelos": 1,
@@ -71,7 +71,8 @@
   "fogao-4-bocas": {
    "hits": 39,
    "combinam": 4,
-   "ofertas": 17
+   "ofertas": 20,
+   "barradasNaTrava": 1
   }
  },
  "pc": {
