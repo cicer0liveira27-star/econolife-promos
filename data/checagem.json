@@ -1,11 +1,11 @@
 {
- "quando": "2026-11-29T19:00:24Z",
+ "quando": "2026-11-29T19:15:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 67,
  "paginas": 65,
  "ofertas": 37,
  "fotos": 37,
- "alertas": 1,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -60,7 +60,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 91,
+   "hits": 93,
    "combinam": 68,
    "ofertas": 21
   },
