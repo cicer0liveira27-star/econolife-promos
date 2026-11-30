@@ -160,6 +160,19 @@
    "ativo": true,
    "criadoEm": "2026-11-27T03:22:43.664Z",
    "id": "fogao-4-bocas"
+  },
+  {
+   "nome": "Aquecedor de Água a gás",
+   "categoria": "Eletrodomésticos",
+   "precoAlvo": 1200,
+   "marcas": "Lorenzetti",
+   "detalhes": "",
+   "unidade": "",
+   "modelos": [],
+   "links": [],
+   "ativo": true,
+   "criadoEm": "2026-11-30T12:22:52.743Z",
+   "id": "aquecedor-de-agua-a-gas"
   }
  ]
 }
