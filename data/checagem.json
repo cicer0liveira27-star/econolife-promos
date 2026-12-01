@@ -1,14 +1,12 @@
 {
- "quando": "2026-12-01T18:30:22Z",
+ "quando": "2026-12-01T18:38:05Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 37,
- "fotos": 37,
- "alertas": 0,
- "semResultado": [
-  "tv"
- ],
+ "ofertas": 51,
+ "fotos": 44,
+ "alertas": 5,
+ "semResultado": [],
  "falhas": [
   {
    "produto": "microondas",
@@ -81,7 +79,7 @@
   }
  },
  "pc": {
-  "atualizadoEm": "2026-11-27T03:23:27Z",
-  "usado": false
+  "atualizadoEm": "2026-12-01T18:33:18Z",
+  "usado": true
  }
 }
