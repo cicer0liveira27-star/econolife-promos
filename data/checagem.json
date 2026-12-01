@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-01T13:45:18Z",
+ "quando": "2026-12-01T14:00:26Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
@@ -39,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 36,
+   "hits": 35,
    "combinam": 4,
    "ofertas": 10
   },
@@ -60,7 +60,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 90,
+   "hits": 91,
    "combinam": 68,
    "ofertas": 20
   },
@@ -70,9 +70,9 @@
    "ofertas": 21
   },
   "fogao-4-bocas": {
-   "hits": 41,
+   "hits": 40,
    "combinam": 6,
-   "ofertas": 16,
+   "ofertas": 17,
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
