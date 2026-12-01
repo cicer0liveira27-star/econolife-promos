@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-01T17:00:32Z",
+ "quando": "2026-12-01T17:15:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
@@ -51,7 +51,7 @@
   "iphone-16-lacrado": {
    "hits": 12,
    "combinam": 3,
-   "ofertas": 7
+   "ofertas": 13
   },
   "cooktop-4-bocas-a-gas": {
    "modelos": 2,
@@ -71,8 +71,9 @@
   },
   "fogao-4-bocas": {
    "hits": 40,
-   "combinam": 5,
-   "ofertas": 14
+   "combinam": 6,
+   "ofertas": 18,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
