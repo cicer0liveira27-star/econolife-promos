@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-01T21:15:18Z",
+ "quando": "2026-12-01T21:30:25Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
- "paginas": 73,
+ "paginas": 72,
  "ofertas": 36,
  "fotos": 36,
  "alertas": 0,
@@ -39,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 35,
+   "hits": 28,
    "combinam": 4,
    "ofertas": 11
   },
@@ -55,13 +55,13 @@
   },
   "cooktop-4-bocas-a-gas": {
    "modelos": 2,
-   "modelosAchados": 1,
-   "ofertas": 5,
-   "barradasNaTrava": 9
+   "modelosAchados": 0,
+   "ofertas": 0,
+   "barradasNaTrava": 6
   },
   "air-fryer": {
-   "hits": 92,
-   "combinam": 68,
+   "hits": 91,
+   "combinam": 67,
    "ofertas": 20
   },
   "bi-cama-solteiro": {
