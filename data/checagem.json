@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-01T17:45:18Z",
+ "quando": "2026-12-01T18:00:29Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 36,
- "fotos": 36,
+ "ofertas": 37,
+ "fotos": 37,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -25,7 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 15,
+   "ofertas": 16,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -39,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 36,
+   "hits": 35,
    "combinam": 4,
    "ofertas": 11
   },
@@ -60,7 +60,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 90,
+   "hits": 91,
    "combinam": 68,
    "ofertas": 20
   },
