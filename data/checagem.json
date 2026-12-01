@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-01T07:00:28Z",
+ "quando": "2026-12-01T07:15:18Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 37,
- "fotos": 37,
+ "ofertas": 39,
+ "fotos": 39,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -60,7 +60,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 92,
+   "hits": 91,
    "combinam": 68,
    "ofertas": 20
   },
@@ -71,9 +71,9 @@
   },
   "fogao-4-bocas": {
    "hits": 40,
-   "combinam": 5,
-   "ofertas": 19,
-   "barradasNaTrava": 2
+   "combinam": 4,
+   "ofertas": 17,
+   "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
