@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-01T19:45:18Z",
+ "quando": "2026-12-01T20:00:29Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
  "ofertas": 50,
  "fotos": 43,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [],
  "falhas": [
   {
@@ -37,7 +37,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 34,
+   "hits": 35,
    "combinam": 4,
    "ofertas": 11
   },
@@ -58,8 +58,8 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 89,
-   "combinam": 67,
+   "hits": 91,
+   "combinam": 68,
    "ofertas": 20
   },
   "bi-cama-solteiro": {
@@ -69,8 +69,8 @@
   },
   "fogao-4-bocas": {
    "hits": 40,
-   "combinam": 6,
-   "ofertas": 18,
+   "combinam": 5,
+   "ofertas": 14,
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
