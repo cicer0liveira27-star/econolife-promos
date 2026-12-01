@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-01T19:00:33Z",
+ "quando": "2026-12-01T19:15:16Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 51,
- "fotos": 44,
+ "ofertas": 50,
+ "fotos": 43,
  "alertas": 0,
  "semResultado": [],
  "falhas": [
@@ -58,7 +58,7 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 92,
+   "hits": 93,
    "combinam": 68,
    "ofertas": 20
   },
