@@ -81,17 +81,6 @@
    ]
   },
   {
-   "nome": "Iphone 16",
-   "categoria": "Eletrônicos",
-   "precoAlvo": 4600,
-   "marcas": "Apple",
-   "detalhes": "",
-   "unidade": "1",
-   "ativo": true,
-   "criadoEm": "2026-11-05T16:36:03.477Z",
-   "id": "iphone-16-lacrado"
-  },
-  {
    "nome": "Forno de Embutir Elétrico",
    "categoria": "Eletrodomésticos",
    "precoAlvo": 900,
