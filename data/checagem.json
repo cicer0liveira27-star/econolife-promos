@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-02T00:00:24Z",
+ "quando": "2026-12-02T00:15:20Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
  "ofertas": 35,
  "fotos": 35,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -51,7 +51,7 @@
   "iphone-16-lacrado": {
    "hits": 12,
    "combinam": 3,
-   "ofertas": 13
+   "ofertas": 14
   },
   "cooktop-4-bocas-a-gas": {
    "modelos": 2,
