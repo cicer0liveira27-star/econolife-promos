@@ -1,9 +1,9 @@
 {
- "atualizadoEm": "2026-12-02T12:45:17Z",
+ "atualizadoEm": "2026-12-02T12:51:04Z",
  "status": {
-  "resumo": "36 ofertas de lojas confiáveis via Buscapé e Zoom",
+  "resumo": "49 ofertas de lojas confiáveis via Buscapé e Zoom",
   "produtosVerificados": 13,
-  "alertas": 0
+  "alertas": 7
  },
  "itens": {
   "geladeira": {
@@ -18,7 +18,7 @@
      "imagem": "https://image.zst.com.br/17F50FBA99E696543979B69016057BF9_235_235.jpg",
      "observacao": "ou 8x de R$ 331,12",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
     },
     {
@@ -31,7 +31,31 @@
      "imagem": "https://image.zst.com.br/E27683F2C31D9E7B5F22C71DC10BF551_235_235.jpg",
      "observacao": "ou 12x de R$ 233,25",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
+     "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
+    },
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V",
+     "preco": 2999,
+     "url": "https://www.amazon.com.br/Geladeira-Electrolux-Efficient-AutoSense-Duplex/dp/B0DN3RX4L8/ref=sr_1_3?dib=eyJ2IjoiMSJ9.CnP50fjVkcgbWeh9vCx5UcPxPCZIivR6Mn4ugB9H5XitAGjamIcBglcitgTGfcVoONg3eb8Dk8fB9XT13PfVltFdORZpvYJGKwUx688iQ-HvtZ_q3Dx0UZX_e2TuarVUQWLoqbvF4xkT67k4mfNfGY-cN3nPQL1c88jR4UAKVP9LsXB0DmLe9LNclK1ecdQTbCOYZBhqle_8D-igZKKASmBsV_f7mmq18JEZScSMNHPEi78lnotJM7kxSMeaafNOo6pydeb37u2jWvnqNyT93UrOtgc_FAcKgjUmTHLOLo4.fEkd66p0pWO7-BGQZK7RLnUfAud2UDJXmdhBRvohX8k&dib_tag=se&keywords=electrolux+tf70s&qid=1796215586&sr=8-3&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751",
+     "imagem": "https://m.media-amazon.com/images/I/41FhtTDaN0L._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "Geladeira Electrolux Frost Free com AutoSense 432L Efficient Duplex Inox Look (TF70S)",
+     "preco": 2999,
+     "url": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-com-autosense-432l-efficient-duplex-inox-look-tf70s/p/MLB44017283",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
     },
     {
@@ -44,34 +68,8 @@
      "imagem": "https://image.zst.com.br/5C087F20E580B2952D1EC90E175DB00E_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
-    },
-    {
-     "loja": "Magazine Luiza",
-     "vendedor": null,
-     "titulo": "Refrigerador de 02 Portas Electrolux Frost Free com 480 Litros Efficie",
-     "preco": 3760.67,
-     "url": "https://www.buscape.com.br/lead?oid=1431968239&channel=1",
-     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-litros-cor-inox",
-     "imagem": "https://image.zst.com.br/AB3696A84CC5B404ADBBA7C87A68DBA0_235_235.jpg",
-     "observacao": "ou 10x de R$ 395,86",
-     "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
-     "modelo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)"
-    },
-    {
-     "loja": "Amazon",
-     "vendedor": null,
-     "titulo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)",
-     "preco": 3796.24,
-     "url": "https://www.buscape.com.br/lead?oid=1286278095&channel=1",
-     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-litros-cor-inox",
-     "imagem": "https://image.zst.com.br/C7D2F98519AEF7FFA99F72B30986AF99_235_235.jpg",
-     "observacao": "",
-     "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
-     "modelo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)"
     }
    ],
    "historico": [
@@ -216,7 +214,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "lava-loucas": {
    "ofertas": [
@@ -230,7 +228,7 @@
      "imagem": "https://image.zst.com.br/388A70EF04BEFC7B35A351C197F90763_235_235.jpg",
      "observacao": "ou 10x de R$ 195,90",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Americanas",
@@ -242,7 +240,7 @@
      "imagem": "https://image.zst.com.br/60604999A5903A45C1FD40518F3BE386_235_235.jpg",
      "observacao": "ou 8x de R$ 255,24",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Webcontinental",
@@ -254,7 +252,7 @@
      "imagem": "https://image.zst.com.br/3CAC4738123052F91C5554DA6A6FBAB5_235_235.jpg",
      "observacao": "ou 8x de R$ 249,59",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Fast Shop",
@@ -266,7 +264,7 @@
      "imagem": "https://image.zst.com.br/7FF8492619113FDC0CA977AFB913049C_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Electrolux",
@@ -278,7 +276,7 @@
      "imagem": "https://image.zst.com.br/875E8BB7A4660BBE4668F780990859A3_235_235.jpg",
      "observacao": "ou 14x de R$ 142,78",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -423,7 +421,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "lavadora": {
    "ofertas": [
@@ -437,7 +435,7 @@
      "imagem": "https://image.zst.com.br/69C685898BF4AF662AA335AE54846A56_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -449,7 +447,7 @@
      "imagem": "https://image.zst.com.br/23B0E43C355D8D549808502CE8F6BA10_235_235.jpg",
      "observacao": "ou 10x de R$ 398,88",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Fast Shop",
@@ -461,7 +459,7 @@
      "imagem": "https://image.zst.com.br/E98C776A205AFF90B4CEDF8CC8B53F13_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -606,10 +604,22 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "microondas": {
    "ofertas": [
+    {
+     "loja": "Buscape",
+     "vendedor": null,
+     "titulo": "Micro-ondas Electrolux 31 Litros MI41S",
+     "preco": 381.81,
+     "url": "https://www.buscape.com.br/search?q=Microondas%20",
+     "imagem": "https://image.zst.com.br/01FF8A050DC9C1E8FDABF384D380D20A_235_235.jpg",
+     "observacao": "seu link",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": "https://www.buscape.com.br/search?q=Microondas%20"
+    },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
@@ -620,7 +630,7 @@
      "imagem": "https://i.zst.com.br/thumbs/51/indsp.gif",
      "observacao": "ou 5x de R$ 136,42",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -633,7 +643,7 @@
      "imagem": "https://image.zst.com.br/28BFA9C1B39B673E5F4DDC5A828C23EF_235_235.jpg",
      "observacao": "ou 8x de R$ 93,62",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -646,7 +656,19 @@
      "imagem": "https://image.zst.com.br/BA6B2639BDFD6D1174D690B15EBED6A8_235_235.jpg",
      "observacao": "ou 13x de R$ 57,61",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
+     "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
+    },
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V",
+     "preco": 820,
+     "url": "https://www.amazon.com.br/Micro-Ondas-MI41S-Prata-220v-Electrolux/dp/B076XC1QX7/ref=sr_1_5?dib=eyJ2IjoiMSJ9.tGqqDcPPjuhgA4G0QKAfF3us73MKo727J8Bfj4Tp6RQ6D713CdSw4fDAU6jdCpvf8Tn9kWB3XTS463GT83YrapyQLpl7jC8ijc3gK1r1OKvfNSz7r8rArdmL4CjZ7F6ud9xtKQKZhBpahMMoLJ6c_seKIoaDTEETiWfdM63lCVvFI-nQ9lQZkH0WK1y7mIuzCdDnw-OnMeZA0jzj_YfyPG5UnFD2rK_Bqh5PIqxbStsFndqyFR6bv5H_i40P91A5s5M44LBqOO7bb4rOyCd1dT_KT78WlTNoxBA_vgFYDdU.rmlTacUGOLH6p2U9jFnmeWLpCxF4Bjda10yV2nEsZic&dib_tag=se&keywords=electrolux+mi41s&qid=1796215609&sr=8-5",
+     "imagem": "https://m.media-amazon.com/images/I/41KuuCLPAJL._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     }
    ],
@@ -788,36 +810,36 @@
     },
     {
      "d": "2026-12-02",
-     "p": 648.0,
-     "loja": "Magazine Luiza"
+     "p": 381.81,
+     "loja": "Buscape"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "tv": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+     "preco": 2399,
+     "url": "https://www.amazon.com.br/Samsung-Crystal-U8000H-Companion-Est%C3%A1dio/dp/B0HBYMG565/ref=sr_1_5?dib=eyJ2IjoiMSJ9.RpuPZM0y5_8Vzw4gyTR59gbPXTyrtVf7kdvUaCn0LTYcnHuqGVFlNdXks3Nf2C8rM3Vj2kRUqf55LG4glpmtV4kQr9HKGJLtP-fNKXDrZDufho-tmnIQTrenwoDGc5xgRjYSLONA0rRTrLxfnGdBiWuW8trxCnN9UPNRxqsq7Odf1NBuglqtCCsGEeLzFq7AF3WZDOhd2QCNU54nxNs3wreALn_D49M5iEYOaQZGI6AuoUf8bxlrb-E_yfA7D-nsfPxxf6Qq3JFXhrJLy-Rwt7sQvhVw1myyKLYW_5ErUc0.879FX5QR6ve0kK-hlKiRkNpToBOJ6hkwDTW_lDhF0mg&dib_tag=se&keywords=Smart+TV+Samsung+Crystal+UHD+55&qid=1796215628&sr=8-5&ufe=app_do%3Aamzn1.fos.9e6a115c-05b9-4b96-8e1c-b1f9ce2ac1a6",
+     "imagem": "https://m.media-amazon.com/images/I/51Sg1BAA14L._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
+    },
     {
      "loja": "Mercado Livre",
      "vendedor": null,
      "titulo": "Smart Tv Samsung Led 55 Lh55befh4ggxzd Led Crystal Processor 4k Uhd Tizen 110v/220v",
      "preco": 2699,
-     "url": "https://www.mercadolivre.com.br/smart-tv-samsung-led-55-lh55befh4ggxzd-led-crystal-processor-4k-uhd-tizen-110v220v/p/MLB58378317",
+     "url": "https://click1.mercadolivre.com.br/mclics/clicks/external/MLB/count?a=PlJyf4vbBgG3zYSD%2B89Ntoie4H1tgSPAW%2FyeblTet0KJNGwm2TVX%2BoJtQ%2FGjyZaL34wAvKs3Am9sElNWRJ1rICXB3Ugto0sh%2FoUDZ%2Bbc3YeXohv9Lv8kzXjT%2BNm%2B9CMw8BJY8Dlf87n%2FuimkdHFC6%2FPQJGUbLH45m7HrDeRriveGhZ%2FR8x9u%2B70BG6vP4G2VnmC12V9Rme3kDRcX2DPWPelgEFOcoGX4R9guc%2Bo%2F9AYLSZXw%2FiWUuFLMS%2BlBvUAG9NwVPPIPf%2BWrA0qUOawteyqxeSLcev9DSeaRxLSDIJ%2B%2Fql0iBacflaZNJGkBidtZ3d%2FKqQ8ZWraY0%2FCXewu5xN%2BvWEgRUheA5Je%2B0sbQ7njO1dA4FYaZJdq8%2BIuQsBs0bQnhpUjmdIGD3WrKNFzRcFVzIoQ9ni9Pq2W8%2Fjs5uO01pA3pEFaRCJ29VHhaehShrUnx%2F%2BtYV1tbvDV8L6V3qrXzGAAZXUaE%2FO5vltMeZe6EysdvMABBYOZjIKUunQCgdez6hsKeTHkA6a63X8duHVZF5jpy3hsdb5EjzYHxVQMLe9sd0287fYKBXYp2%2BB8L3RT2O6jQl2RoOzSAWJYvbKCj6STivBet%2Fi6WoyUBrsE1ydRqPC144UEwkTtVagVB5A4KVS19s61EuvVDuNlt2JVHihtiHOg5vq%2Fbzqt2LMs8AV8lwa58b83LrSSmxgL0AkALkFUgS70TSkvrCzK%2Fc8aTB4R7M83mgzgIUTSRalTKEaiUh98HGywuhmFKBFnqt1xF6sCbqVipekJdZhOYfvOOqT01IosNy%2Fuhgz29VZeTTUnCCvoaQRlXlE4qyN74DtKU3%2B97JC6CMvKjE0WoaiaFOBwAU2fKbVvkjAbz%2BRJ9ir7qma20NICVgS07TVgo1O67E%2FuRcEXjYbYTJmrv2deT%2F47zNTwWSRqyxBw5aU7adCIM2xZY4YNJ2hlmBK7nZUEwOTkcfy18UWP4oOdS%2FRl0faHJzR55XP4cUVzW0rSvlPgwZIXUDE7JJLkFaGwXcZCY0JQaB4OkMrlZt572JMa3FFs%3D&pdp_filters=item_id%3AMLB4577728777",
      "imagem": null,
      "observacao": "achado pelo robô do PC",
      "verificado": true,
-     "encontradoEm": "2026-12-01T18:33:18Z",
-     "modelo": null
-    },
-    {
-     "loja": "Amazon",
-     "vendedor": null,
-     "titulo": "Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
-     "preco": 2949,
-     "url": "https://www.amazon.com.br/Samsung-Crystal-U8000H-Companion-Est%C3%A1dio/dp/B0HBYMG565/ref=sr_1_5?dib=eyJ2IjoiMSJ9.F9P6R7CqrRHHnRX7rsD10p3An1tedS3EVMX5p4xdibTBBteECMBMXwfWQRzz3Nh1M3Vj2kRUqf55LG4glpmtVyJlJCkemFJMcgxtFusQ8QZ-zctgIqDhi_ai5A5TIUSWKnhbpjTXLmZor-iHSUcP5_KJgh-_yKYhTdYAR-NVNciCO_wizzeyu7V0R3G30GBjU7HPKBSiJbIbO7vsH9k2DP6VkAW_RjJQ30AcOGzFMVQg-2mwdCOi4spcttlpkLRRvaMi4qMgo0rHEb9UN0w1UYO9ZWmPuSbu1mjxNaU_oTM.vU-VI-Ia41jPwe0fweZ6JrLtWs690wApRQDQEkXwsqo&dib_tag=se&keywords=Smart+TV+Samsung+Crystal+UHD+55&qid=1796150034&sr=8-5",
-     "imagem": "https://m.media-amazon.com/images/I/51Sg1BAA14L._AC_UL320_.jpg",
-     "observacao": "achado pelo robô do PC",
-     "verificado": true,
-     "encontradoEm": "2026-12-01T18:33:18Z",
+     "encontradoEm": "2026-12-02T12:46:55Z",
      "modelo": null
     }
    ],
@@ -856,12 +878,29 @@
      "d": "2026-12-01",
      "p": 2699,
      "loja": "Mercado Livre"
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2399,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "ventilador": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 110V - VSP-40-B",
+     "preco": 97.3,
+     "url": "https://www.amazon.com.br/MONDIAL-Ventilador-Mondial-Super-Power/dp/B09B15RDJ6/ref=sr_1_5?dib=eyJ2IjoiMSJ9.9hcRCj679SfEM60H1cui78hF3sNIjuvifo_3WbbJ02nOHXCqExzzcyAIRA6wfg7FIfkH4-TxhEC-fypo0Z1EFGx4scj4PZ8ZpU6YmsmDYY0i9rY_j-KghB-3fSCd9ese2BsV2Plmq2ZhCwDUXg_TdgGCHKISUj_wovRNKPuWU3SgObuxwXkF8wvsdS2vCB8MdOQw0VI8GbXLHw_9Zy2m2TBo-ykN4gj39yATMt-i18wV6mqXd4-MACJzilYBhNJTHdOGLBo6Z4tqXeKxzfT2ZdQK9hRvSnVVWCzapdGyCZg.n3IkPZHsLn-lZMYOlohQx4OUcjjHnSPnRBTflVi-ZBM&dib_tag=se&keywords=Ventilador+40CM&qid=1796215671&sr=8-5&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08",
+     "imagem": "https://m.media-amazon.com/images/I/81r2JL+Ru5L._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
+    },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
@@ -872,7 +911,7 @@
      "imagem": "https://image.zst.com.br/19AF806CE7991C409A79FBCC9C575622_235_235.jpg",
      "observacao": "ou 2x de R$ 67,90",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
     },
     {
@@ -885,8 +924,20 @@
      "imagem": "https://image.zst.com.br/6DC9A3E977C4290F3A958AEED51A441B_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "ventilador 40cm mondial",
+     "preco": 250,
+     "url": "https://lista.mercadolivre.com.br/ventilador-40cm-mondial",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
     }
    ],
    "historico": [
@@ -1027,11 +1078,11 @@
     },
     {
      "d": "2026-12-02",
-     "p": 129.0,
-     "loja": "Magazine Luiza"
+     "p": 97.3,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "iphone-16-lacrado": {
    "ofertas": [
@@ -1045,7 +1096,19 @@
      "imagem": "https://image.zst.com.br/BEFCDBE1F783C7AF73B15CB5865B520F_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "Apple iPhone 16 (128 GB) - Verde-acinzentado - Distribuidor Autorizado",
+     "preco": 4854,
+     "url": "https://www.mercadolivre.com.br/apple-iphone-16-128-gb-verde-acinzentado-distribuidor-autorizado/p/MLB1040287792",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
     },
     {
      "loja": "Magazine Luiza",
@@ -1057,7 +1120,7 @@
      "imagem": "https://image.zst.com.br/8F56B1A4E95136E6F24EDCFEE6CBB4E4_235_235.jpg",
      "observacao": "ou 10x de R$ 599,90",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -1202,10 +1265,22 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "cooktop-4-bocas-a-gas": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Cooktop 4 Bocas a Gás Dako Pratiko com Acendimento Automático e Mega Chama Preto Bivolt | Amazon.com.br",
+     "preco": 409.9,
+     "url": "https://www.amazon.com.br/Cooktop-Dako-Pratiko-Acendimento-Autom%C3%A1tico/dp/B0G1CR9S5P/ref=asc_df_B0G1CR9S5P?mcid=e13fac0243383cfc9552b3e576e8a7e2&tag=googleshopp00-20&linkCode=df0&hvadid=709884460996&hvpos=&hvnetw=g&hvrand=9827606470823910892&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2673443684352&psc=1&hvocijid=9827606470823910892-B0G1CR9S5P-&hvexpln=0&language=pt_BR",
+     "imagem": null,
+     "observacao": "seu link",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": "https://www.amazon.com.br/Cooktop-Dako-Pratiko-Acendimento-Autom%C3%A1tico/dp/B0G1CR9S5P/ref=asc_df_B0G1CR9S5P?mcid=e13fac0243383cfc9552b3e576e8a7e2&tag=googleshopp00-20&linkCode=df0&hvadid=709884460996&hvpos=&hvnetw=g&hvrand=9827606470823910892&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2673443684352&psc=1&hvocijid=9827606470823910892-B0G1CR9S5P-&hvexpln=0&language=pt_BR"
+    },
     {
      "loja": "Americanas",
      "vendedor": null,
@@ -1216,8 +1291,20 @@
      "imagem": "https://image.zst.com.br/A67FAE4DE3D7DEF134D9CBA3D93B7D50_235_235.jpg",
      "observacao": "ou 8x de R$ 72,08",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Cooktop 4 Bocas a Gás GLP Electrolux Mesa de Vidro Preto Acendimento Automático Efficient KE4GR"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "Cooktop 4 Bocas Dako Pratiko Mesa de Vidro e Acendimento Super Automático A Gás Preto Bivolt",
+     "preco": 529,
+     "url": "https://www.mercadolivre.com.br/cooktop-4-bocas-dako-pratiko-mesa-de-vidro-e-acendimento-super-automatico-a-gas-preto-bivolt/p/MLB65017086",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": "Cooktop 4 Bocas a Gás Dako Pratiko com Acendimento Automático e Mega Chama Preto Bivolt"
     },
     {
      "loja": "Fast Shop",
@@ -1229,7 +1316,7 @@
      "imagem": "https://image.zst.com.br/C9BE1792FC63CFDE224E2DD7137024C8_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "Cooktop 4 Bocas a Gás GLP Electrolux Mesa de Vidro Preto Acendimento Automático Efficient KE4GR"
     }
    ],
@@ -1371,11 +1458,11 @@
     },
     {
      "d": "2026-12-02",
-     "p": 519.0,
-     "loja": "Americanas"
+     "p": 409.9,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "forno-de-embutir-eletrico": {
    "ofertas": [
@@ -1389,8 +1476,20 @@
      "imagem": "https://image.zst.com.br/75754789BB5E2C152A436CF60B6400CE_235_235.jpg",
      "observacao": "ou 9x de R$ 122,21",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "https://www.amazon.com.br/Embutir-El%C3%A9trico-Dako-Supreme-Anal%C3%B3gico/dp/B0GL28Z6ZF/ref=asc_df_B0GL28Z6ZF?mcid=061fe007c99a3b45908f4ced70de1957&tag=googleshopp00-20&linkCode=df0&hvadid=796541962718&hvpos=&hvnetw=g&hvrand=14478734409844394856&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2521480149047&psc=1&hvocijid=14478734409844394856-B0GL28Z6ZF-&hvexpln=0&language=pt_BR"
+    },
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Forno de Embutir Elétrico Dako Supreme 52 L Analógico Preto - 220V",
+     "preco": 1158,
+     "url": "https://www.amazon.com.br/sspa/click?ie=UTF8&spc=MToyMjU4MDQzNDQyODM5NjkyOjE3OTYyMTU3NTg6c3BfYXRmOjMwMTU3MzE3NjgxOTYwMjo6MDo6&url=%2FEmbutir-El%25C3%25A9trico-Dako-Supreme-Anal%25C3%25B3gico%2Fdp%2FB0GL28Z6ZF%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.uL_WOGalWJ6NR9QkIVz6ZWsJ-hiW7nTmM6x8KIK_qiiA2uNISGBGTNhL0WM2inXd0gLmhnUH28LKF-yWueBRmzzWityQXnpemsNBqmeN_T7E35XE-LtTKbNQcB5T8d2MsdVgYwrn8uEB80jm5b6pft7xAy4FdUcndYRf7j_naT-tF5ZmCPj0si7TnQZWZMTB1nFeQrWkyCLxreQl79ZKfeLb52LDCwRHIHXOy-gn9leEkwFBMUH7VEbtj3WTJ9ZjDPAelQmspPP5LmG9wIuBy_B7iLfCaAZH1z-XLBPHft8.ApdP_OYsi5kke4PG-GNoZVN2hnxySlvR2qbajUftLGU%26dib_tag%3Dse%26keywords%3DForno%2Bde%2BEmbutir%2BEl%25C3%25A9trico%26qid%3D1796215758%26sr%3D8-1-spons%26ufe%3Dapp_do%253Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1",
+     "imagem": "https://m.media-amazon.com/images/I/51aupfAhXhL._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
     },
     {
      "loja": "Webcontinental",
@@ -1402,7 +1501,7 @@
      "imagem": "https://image.zst.com.br/4D40E3B8B0C6D7C5485F07CFBE333A57_235_235.jpg",
      "observacao": "ou 8x de R$ 217,37",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z",
+     "encontradoEm": "2026-12-02T12:51:04Z",
      "modelo": "https://www.amazon.com.br/Embutir-El%C3%A9trico-Dako-Supreme-Anal%C3%B3gico/dp/B0GL28Z6ZF/ref=asc_df_B0GL28Z6ZF?mcid=061fe007c99a3b45908f4ced70de1957&tag=googleshopp00-20&linkCode=df0&hvadid=796541962718&hvpos=&hvnetw=g&hvrand=14478734409844394856&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2521480149047&psc=1&hvocijid=14478734409844394856-B0GL28Z6ZF-&hvexpln=0&language=pt_BR"
     }
    ],
@@ -1548,7 +1647,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "air-fryer": {
    "ofertas": [
@@ -1562,7 +1661,7 @@
      "imagem": "https://image.zst.com.br/9EB4CD241DA28D386482C20A3AAD501E_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -1574,7 +1673,7 @@
      "imagem": "https://image.zst.com.br/99309CE68AF079F5FD548F106D73905D_235_235.jpg",
      "observacao": "ou 5x de R$ 44,00",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Fast Shop",
@@ -1586,7 +1685,7 @@
      "imagem": "https://image.zst.com.br/1FFAB5A3184BC74833CDA4C072F14765_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -1726,10 +1825,22 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "bi-cama-solteiro": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Cama de Solteiro 88x188cm, Metal, Cabeceira, 300kg | Estrutura metálica resistente com cabeceira, suporta até 300kg e acom...",
+     "preco": 189,
+     "url": "https://www.amazon.com.br/Solteiro-88x188cm-Metal-Cabeceira-300kg/dp/B0FZ99Y541/ref=sr_1_31?dib=eyJ2IjoiMSJ9.2Nlj1vJ1PBXNd6tdqGQ6mOb1c18jmGRkLK3r0L6vc_jm0x45RUY0351up_nfzpZ2Pu_PEkf54RyoXrfH-QR0flCLq2VaebvgvV6_8YvpanULaC14Dayr8QqDdVJJ6RTMXXwhukaV0A7_Xxg3j2_jV7b0TrP2OMXpOROB9-WJebFnKMSGRqyp1e-YNAxeVUjEo7QBdIQWNMyu26Ft7zKbStFkPMDcBAmRoHooGrDQsymDOvoQid3IkL-bDWvS91D5l85hQwrslDPIsOAeMDaoB_7VeTWrNgqjmINtntayYP4.Diqj3pb6UILySynt8j60dlTc1c0rLt43lvSOFn_Furw&dib_tag=se&keywords=bicama+solteiro&qid=1796215798&sr=8-31&ufe=app_do%3Aamzn1.fos.fcd6d665-32ba-4479-9f21-b774e276a678",
+     "imagem": "https://m.media-amazon.com/images/I/81Y3yKHjnbL._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
+    },
     {
      "loja": "Americanas",
      "vendedor": null,
@@ -1740,7 +1851,7 @@
      "imagem": "https://image.zst.com.br/08AA83274E9234B03D6DF219DBBC07F2_235_235.jpg",
      "observacao": "ou 4x de R$ 59,37",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -1752,19 +1863,7 @@
      "imagem": "https://image.zst.com.br/D2A354214AAB97936E6C52D20E4F6518_235_235.jpg",
      "observacao": "ou 3x de R$ 83,33",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
-    },
-    {
-     "loja": "Amazon",
-     "vendedor": null,
-     "titulo": "Cama Solteiro Mônaco Tcil Móveis Cinamomo",
-     "preco": 249.99,
-     "url": "https://www.buscape.com.br/lead?oid=1075717654&channel=1",
-     "pagina": "https://www.buscape.com.br/cama/cama-solteiro-monaco-tcil",
-     "imagem": "https://image.zst.com.br/1964701D533B2D9393AC76B64DBD16EE_235_235.jpg",
-     "observacao": "",
-     "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
      "loja": "Webcontinental",
@@ -1776,7 +1875,19 @@
      "imagem": "https://image.zst.com.br/5B570B620D0951C05C0F81DAACB263B0_235_235.jpg",
      "observacao": "ou 3x de R$ 103,33",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "Bicama Solteiro Com Auxiliar Vira Casal 3 Em 1 Compacta",
+     "preco": 542,
+     "url": "https://click1.mercadolivre.com.br/mclics/clicks/external/MLB/count?a=YpB6dqcFQzn9DEExcS5%2F8YmCApqS7pux3mkxUlz9HmSZjWDlKM0f7ScAPMkkZf0KALTHi49y5eGCQ3alSG8Q7F%2FkS12LrisPeo83QH7v3t8fW3YuJBSwUhgmJF7WqUHdqd6%2BD0PsrCyGfTNhAu%2BHyoyZlOncwj4ts7dFtm9gHTs0f2uvsWUmysi3GuttJext2g2rPnt01oaXry5uj04zdAkejP86nHW%2FgTZ%2BNI7gtgmuESMz2M8024dwCHHjtRHSsE0WThGFsi65lU3Qvk0hQW5Em4ehajaQDOXjHLEuZSYatrLtD0wxVdB05hWVjmDuVhfl5xlLr%2BlbXCV8wE0MOntuAXGxIoWsGIc%2BICVjOSz8bWGaJT1FsGGQctELrrLxFUDku6bAmlTwqDFGOC34f3hiCLLQFF2W5Cn7SYoI8JyISUMkfS0efCam1NP0HukbmtDf1IZupNKrMoeoqmMOny8UlJFjksQoOUTlL%2FPf9lvIDu3eYmzP8OezxK35xDksGWhkASOsnux2ONO7afsYv4gdSARd0W4%2BJNXwuK2opw7K5E232gB0iYQrsd26MBDopjzO6UlWnSeNqiqnybsGmKDbVaFrlyAVNojMA4r0AIeYdd5fYmnQ18b%2Fjva7h0Q9rQQixPlrcyCCxqz%2F1JH58sbz%2F9VWFq5Y0u6N9SzIkeJdX8qdV9eVTUfBcFXx%2F8zKJs0B1G92J6P638QEkadTvzTKp9NOMj%2FheJll10WYC2D2Mew%2Fe581VzC41JshEus9QpCiIjkiI9qtQ09bqpA05yKey9%2FqkAlFvEHroyK98P9yWF%2FP5ai9k79Z1V7SFWNBQQC0LeB12CYZsN81TTPfVlYUxrV6ydMs1lT30pbbJKV2QoOu9LaqkAcuvWT5jQzS%2BQD8MhvebjSX4jgS4EfAZzzF1WYgCTGKLp1KtGGFqcrf8qiLs%2BnRY375SAijNgIEyh987eWIkSO1fplVl9jihcTY4x9AkStp1J6jqc812YjwyNhxBSZs&searchVariation=187259658301&pdp_filters=item_id%3AMLB4007179293",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
     }
    ],
    "historico": [
@@ -1842,14 +1953,26 @@
     },
     {
      "d": "2026-12-02",
-     "p": 213.73,
-     "loja": "Americanas"
+     "p": 189,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "fogao-4-bocas": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Fogão Esmaltec a Gás 4 Bocas com Mesa de Vidro Temperado Preto IDEAL Top Glass T4VAP Acendimento Automático Forno 50L Bivo...",
+     "preco": 883,
+     "url": "https://www.amazon.com.br/Fog%C3%A3o-Esmaltec-Ideal-Autom%C3%A1tico-Bivolt/dp/B0FR5C4RYP/ref=sr_1_20?dib=eyJ2IjoiMSJ9.CGmKcjTqhQLkT-9OwjXNE6gbosoK6TLB1ViHpmiT4kZ6vQtfIpYDmolWedEUfHUPMTold1Rf7RhEQrL2O6F_bdXBhM_dsU8uZPO_xQusvGzL2MgbSCRmlEfONqH3O8Akk4tq410XlPMMwC2HH_-5SZcVzjoB2DL9MD88An3J1gMbHpI049pE5dhkCqOhBSOr4uIRzEHOB17yrne0OQCrrwK2SjK1P0i_oVhv34z7suXtpT95jpT9BVn3P2otZJSu1vyg7r_QwwuWikqk03Jo75lo_QgEItWv1E_cd0NOKGA.c72nL8UdUfApkqQZWr0kT-OtOzKJhG1qpRsXLhU09II&dib_tag=se&keywords=Fog%C3%A3o+4+bocas+-+Tampo+de+vidro&qid=1796215814&sr=8-20&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751",
+     "imagem": "https://m.media-amazon.com/images/I/41N20N22B4L._AC_UL320_.jpg",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
+    },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
@@ -1860,19 +1983,19 @@
      "imagem": "https://image.zst.com.br/1E79FF7C85E05EE2C2F26A301105504E_235_235.jpg",
      "observacao": "ou 9x de R$ 125,44",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     },
     {
-     "loja": "Amazon",
+     "loja": "Mercado Livre",
      "vendedor": null,
-     "titulo": "Fogão 4 Bocas Dako Supreme com Mesa em Inox e Acendimento Automático, Branco, Bivolt, 60 Litros, 28,7 kg",
-     "preco": 1039.72,
-     "url": "https://www.buscape.com.br/lead?oid=1480547645&channel=1",
-     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
-     "imagem": "https://image.zst.com.br/3B8556B0D1C0BF1707D824D7AA8A46A4_235_235.jpg",
-     "observacao": "",
+     "titulo": "Fogão 4 Bocas Dako Supreme Glass com Mesa de Vidro e Forno 60 L A Gás Branco Bivolt",
+     "preco": 1176,
+     "url": "https://www.mercadolivre.com.br/fogao-4-bocas-dako-supreme-glass-com-mesa-de-vidro-e-forno-60-l-a-gas-branco-bivolt/p/MLB48936201",
+     "imagem": null,
+     "observacao": "achado pelo robô do PC",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
     },
     {
      "loja": "Webcontinental",
@@ -1884,7 +2007,7 @@
      "imagem": "https://image.zst.com.br/A111801CA51EBA5386E931DEC9562424_235_235.jpg",
      "observacao": "ou 8x de R$ 282,37",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -1915,14 +2038,38 @@
     },
     {
      "d": "2026-12-02",
-     "p": 899.0,
-     "loja": "Magazine Luiza"
+     "p": 883,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   },
   "aquecedor-de-agua-a-gas": {
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Aquecedor Elétrico De Água Versátil Lorenzetti 5500w 127v",
+     "preco": 259.8,
+     "url": "https://www.buscape.com.br/lead?oid=122125387&channel=1",
+     "pagina": "https://www.buscape.com.br/aquecedor-agua/aquecedor-eletrico-de-agua-versatil-lorenzetti-5500w-127v",
+     "imagem": "https://image.zst.com.br/16C26BE0829754189F46375037022C65_235_235.jpg",
+     "observacao": "",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:51:04Z"
+    },
+    {
+     "loja": "Mercado Livre",
+     "vendedor": null,
+     "titulo": "Aquecedor Eletrico Maxi Ultra Lorenzetti P/pia E Lavatórios, 21% OFF, 265",
+     "preco": 265.09,
+     "url": "https://click1.mercadolivre.com.br/mclics/clicks/external/MLB/count?a=KDlO7ygusgVLtT9lHOUda6SBEKXlIYiJSDYGIS2MdFhioUf%2FwjldMFe8gtgJiob61LHYI%2F6v5LuRbt9odo3vYM78kfBANOmw%2F82j5yIozAv%2BXZZ96DTqykA0bYw3tqjBMIRf6SDLi%2BofYetSCPFJ033nUBCsP6SBPU0kMtV92OT%2Fgs2sOBVHCpVw0NKDqTHef7TIBweDmT6E8%2BZEIDxrkgpzpNMTxeVZb3y1sQtTyq0xU1sfCtDaHM6uGY9QxmFXCXJY9IMJaY6ZhWd0KsT5QNZfwqWtGFIsHu99KUgZhe0Sp38hWYbgBPhj8nMy21LeM9yVZKvjX8JGNT0d06WQu2d0nsnIkgw452fvhpeyuyoHR9ZMTON7K%2BHk6tY%2BPWs9gr2zix3VM%2BSb2twXRFCJg7R3RTyi%2BQUk%2BSk43e7LL5fP7XN%2B310Ikvk2zprGFTaxNNE68yH38KiuYJkcG3hnHBJZa1hLXadNgbVbap%2F7gbo3NBGHgmbII6%2FmjFMtxaDoXdnrAeLTC45eSk9ntpFRS0wtHT0lC%2BgkqPoBkLjelb2W4ZYJPwTInt4iz7VKZdCvLaW08XznJg%3D%3D&urldest=https%253A%252F%252Fproduto.mercadolivre.com.br%252FMLB-4230214493-aquecedor-eletrico-maxi-ultra-lorenzetti-ppia-e-lavatorios-_JM%2523item_id%253DMLB4230214493%2526intervention_type%253DTOPINTERVENTION%2526backend_model%253DBADS_RETRIEVAL%2526position%253D1%2526type%253DPAD%2526tracking_id%253D5677ca41-d598-4a4b-aeb4-afb87c66cb44%2526search_layout%253DGRID%2526is_advertising%253Dtrue%2526ad_domain%253DSEARCHDESKTOP_TOPINTERVENTION%2526ad_position%253D1%2526MsJ1HW0AIjuUciglfKKKj4PKY_xqXtHlYsG8vUl3Nns&h=wBalKdYIDfFxGY1GBi1l6qdXyvmKLQU-H-50nlkSlTA",
+     "imagem": "https://http2.mlstatic.com/D_NQ_699191-MLB93938825884_102025-V.webp",
+     "observacao": "achado pelo robô do PC",
+     "verificado": true,
+     "encontradoEm": "2026-12-02T12:46:55Z",
+     "modelo": null
+    },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
@@ -1933,19 +2080,7 @@
      "imagem": "https://image.zst.com.br/8D14248FA27CE070A0925E990505A042_235_235.jpg",
      "observacao": "ou 4x de R$ 87,49",
      "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
-    },
-    {
-     "loja": "Amazon",
-     "vendedor": null,
-     "titulo": "Aquecedor de Água a Gás Lz 750BP GLP 7, 0 L/Min, Exaustão Natural, Lorenzetti, 7412087",
-     "preco": 673.97,
-     "url": "https://www.buscape.com.br/lead?oid=74238327&channel=1",
-     "pagina": "https://www.buscape.com.br/aquecedor-agua/aquecedor-a-gas-lorenzetti-lz-750bp-glp",
-     "imagem": "https://image.zst.com.br/141FAAEA863CAD0BBC7B9FD545696AE0_235_235.jpg",
-     "observacao": "",
-     "verificado": true,
-     "encontradoEm": "2026-12-02T12:45:17Z"
+     "encontradoEm": "2026-12-02T12:51:04Z"
     }
    ],
    "historico": [
@@ -1961,119 +2096,14 @@
     },
     {
      "d": "2026-12-02",
-     "p": 332.46,
-     "loja": "Magazine Luiza"
+     "p": 259.8,
+     "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-02T12:45:17Z"
+   "ultimaBusca": "2026-12-02T12:51:04Z"
   }
  },
  "alertas": [
-  {
-   "id": "lavadora-202611270600",
-   "produtoId": "lavadora",
-   "produtoNome": "Lava e Seca",
-   "texto": "Lava e Seca: Samsung Lava e Seca WD11M com Digital Inverter WD11M4473PX Inox Look 1 por R$ 2.987,17 na Amazon (R$ 12,83 abaixo do alvo)",
-   "preco": 2987.17,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1092201757&channel=1",
-   "criadoEm": "2026-11-27T06:00:25Z",
-   "modelo": null,
-   "titulo": "Samsung Lava e Seca WD11M com Digital Inverter WD11M4473PX Inox Look 11/7kg - 127V",
-   "imagem": "https://image.zst.com.br/99596D66792FD3AE5211B23E9195D642_235_235.jpg",
-   "de": 3239.1,
-   "alvo": 3000
-  },
-  {
-   "id": "lava-loucas-202611270615",
-   "produtoId": "lava-loucas",
-   "produtoNome": "Lava-louças",
-   "texto": "Lava-louças: Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com  por R$ 1.548,60 na Amazon (R$ 851,40 abaixo do alvo)",
-   "preco": 1548.6,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
-   "criadoEm": "2026-11-27T06:15:17Z",
-   "modelo": null,
-   "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
-   "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
-   "de": 1669.5,
-   "alvo": 2400
-  },
-  {
-   "id": "iphone-16-lacrado-202611270700",
-   "produtoId": "iphone-16-lacrado",
-   "produtoNome": "Iphone 16",
-   "texto": "Iphone 16: Apple iPhone 16 (128 GB) – Rosa por R$ 4.299,00 na Amazon (R$ 301,00 abaixo do alvo)",
-   "preco": 4299.0,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1428433127&channel=1",
-   "criadoEm": "2026-11-27T07:00:23Z",
-   "modelo": null,
-   "titulo": "Apple iPhone 16 (128 GB) – Rosa",
-   "imagem": "https://image.zst.com.br/FC18C121DEAF95DF2E2D89C449BAC565_235_235.jpg",
-   "de": 4537.84,
-   "alvo": 4600
-  },
-  {
-   "id": "lava-loucas-202611270745",
-   "produtoId": "lava-loucas",
-   "produtoNome": "Lava-louças",
-   "texto": "Lava-louças: Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com  por R$ 1.548,60 na Amazon (R$ 851,40 abaixo do alvo)",
-   "preco": 1548.6,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
-   "criadoEm": "2026-11-27T07:45:16Z",
-   "modelo": null,
-   "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
-   "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
-   "de": 1669.5,
-   "alvo": 2400
-  },
-  {
-   "id": "iphone-16-lacrado-202611270800",
-   "produtoId": "iphone-16-lacrado",
-   "produtoNome": "Iphone 16",
-   "texto": "Iphone 16: Apple iPhone 16 (128 GB) – Branco por R$ 4.299,00 na Amazon (R$ 301,00 abaixo do alvo)",
-   "preco": 4299.0,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1447408574&channel=1",
-   "criadoEm": "2026-11-27T08:00:25Z",
-   "modelo": null,
-   "titulo": "Apple iPhone 16 (128 GB) – Branco",
-   "imagem": "https://image.zst.com.br/87945D666188C4A3627EE32C2FD35305_235_235.jpg",
-   "de": 4537.84,
-   "alvo": 4600
-  },
-  {
-   "id": "iphone-16-lacrado-202611270845",
-   "produtoId": "iphone-16-lacrado",
-   "produtoNome": "Iphone 16",
-   "texto": "Iphone 16: Apple iPhone 16 (128 GB) – Rosa por R$ 4.299,00 na Amazon (R$ 301,00 abaixo do alvo)",
-   "preco": 4299.0,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1428433127&channel=1",
-   "criadoEm": "2026-11-27T08:45:20Z",
-   "modelo": null,
-   "titulo": "Apple iPhone 16 (128 GB) – Rosa",
-   "imagem": "https://image.zst.com.br/FC18C121DEAF95DF2E2D89C449BAC565_235_235.jpg",
-   "de": 4537.84,
-   "alvo": 4600
-  },
-  {
-   "id": "lava-loucas-202611270930",
-   "produtoId": "lava-loucas",
-   "produtoNome": "Lava-louças",
-   "texto": "Lava-louças: Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com  por R$ 1.548,60 na Amazon (R$ 851,40 abaixo do alvo)",
-   "preco": 1548.6,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
-   "criadoEm": "2026-11-27T09:30:26Z",
-   "modelo": null,
-   "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
-   "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
-   "de": 1669.5,
-   "alvo": 2400
-  },
   {
    "id": "iphone-16-lacrado-202611270930",
    "produtoId": "iphone-16-lacrado",
@@ -5036,6 +5066,111 @@
    "alvo": 800,
    "criadoEm": "2026-12-02T12:49:53Z",
    "origem": "telegram"
+  },
+  {
+   "id": "microondas-202612021251",
+   "produtoId": "microondas",
+   "produtoNome": "Micro-ondas",
+   "texto": "Micro-ondas: Micro-ondas Electrolux 31 Litros MI41S por R$ 381,81 na Buscape (R$ 98,19 abaixo do alvo)",
+   "preco": 381.81,
+   "loja": "Buscape",
+   "url": "https://www.buscape.com.br/search?q=Microondas%20",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": "https://www.buscape.com.br/search?q=Microondas%20",
+   "titulo": "Micro-ondas Electrolux 31 Litros MI41S",
+   "imagem": "https://image.zst.com.br/01FF8A050DC9C1E8FDABF384D380D20A_235_235.jpg",
+   "de": 648.0,
+   "alvo": 480
+  },
+  {
+   "id": "tv-202612021251",
+   "produtoId": "tv",
+   "produtoNome": "Smart TV Samsung Crystal UHD 55",
+   "texto": "Smart TV Samsung Crystal UHD 55: Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companio por R$ 2.399,00 na Amazon (caiu 11%)",
+   "preco": 2399,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/Samsung-Crystal-U8000H-Companion-Est%C3%A1dio/dp/B0HBYMG565/ref=sr_1_5?dib=eyJ2IjoiMSJ9.RpuPZM0y5_8Vzw4gyTR59gbPXTyrtVf7kdvUaCn0LTYcnHuqGVFlNdXks3Nf2C8rM3Vj2kRUqf55LG4glpmtV4kQr9HKGJLtP-fNKXDrZDufho-tmnIQTrenwoDGc5xgRjYSLONA0rRTrLxfnGdBiWuW8trxCnN9UPNRxqsq7Odf1NBuglqtCCsGEeLzFq7AF3WZDOhd2QCNU54nxNs3wreALn_D49M5iEYOaQZGI6AuoUf8bxlrb-E_yfA7D-nsfPxxf6Qq3JFXhrJLy-Rwt7sQvhVw1myyKLYW_5ErUc0.879FX5QR6ve0kK-hlKiRkNpToBOJ6hkwDTW_lDhF0mg&dib_tag=se&keywords=Smart+TV+Samsung+Crystal+UHD+55&qid=1796215628&sr=8-5&ufe=app_do%3Aamzn1.fos.9e6a115c-05b9-4b96-8e1c-b1f9ce2ac1a6",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": null,
+   "titulo": "Samsung Smart TV 55\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+   "imagem": "https://m.media-amazon.com/images/I/51Sg1BAA14L._AC_UL320_.jpg",
+   "de": 2699,
+   "alvo": 2200
+  },
+  {
+   "id": "ventilador-202612021251",
+   "produtoId": "ventilador",
+   "produtoNome": "Ventilador 40CM",
+   "texto": "Ventilador 40CM: MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 110V - por R$ 97,30 na Amazon (R$ 22,70 abaixo do alvo)",
+   "preco": 97.3,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/MONDIAL-Ventilador-Mondial-Super-Power/dp/B09B15RDJ6/ref=sr_1_5?dib=eyJ2IjoiMSJ9.9hcRCj679SfEM60H1cui78hF3sNIjuvifo_3WbbJ02nOHXCqExzzcyAIRA6wfg7FIfkH4-TxhEC-fypo0Z1EFGx4scj4PZ8ZpU6YmsmDYY0i9rY_j-KghB-3fSCd9ese2BsV2Plmq2ZhCwDUXg_TdgGCHKISUj_wovRNKPuWU3SgObuxwXkF8wvsdS2vCB8MdOQw0VI8GbXLHw_9Zy2m2TBo-ykN4gj39yATMt-i18wV6mqXd4-MACJzilYBhNJTHdOGLBo6Z4tqXeKxzfT2ZdQK9hRvSnVVWCzapdGyCZg.n3IkPZHsLn-lZMYOlohQx4OUcjjHnSPnRBTflVi-ZBM&dib_tag=se&keywords=Ventilador+40CM&qid=1796215671&sr=8-5&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": null,
+   "titulo": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 110V - VSP-40-B",
+   "imagem": "https://m.media-amazon.com/images/I/81r2JL+Ru5L._AC_UL320_.jpg",
+   "de": 129.0,
+   "alvo": 120
+  },
+  {
+   "id": "cooktop-4-bocas-a-gas-202612021251",
+   "produtoId": "cooktop-4-bocas-a-gas",
+   "produtoNome": "Cooktop 4 Bocas",
+   "texto": "Cooktop 4 Bocas: Cooktop 4 Bocas a Gás Dako Pratiko com Acendimento Automático e Mega C por R$ 409,90 na Amazon (R$ 40,10 abaixo do alvo)",
+   "preco": 409.9,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/Cooktop-Dako-Pratiko-Acendimento-Autom%C3%A1tico/dp/B0G1CR9S5P/ref=asc_df_B0G1CR9S5P?mcid=e13fac0243383cfc9552b3e576e8a7e2&tag=googleshopp00-20&linkCode=df0&hvadid=709884460996&hvpos=&hvnetw=g&hvrand=9827606470823910892&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2673443684352&psc=1&hvocijid=9827606470823910892-B0G1CR9S5P-&hvexpln=0&language=pt_BR",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": "https://www.amazon.com.br/Cooktop-Dako-Pratiko-Acendimento-Autom%C3%A1tico/dp/B0G1CR9S5P/ref=asc_df_B0G1CR9S5P?mcid=e13fac0243383cfc9552b3e576e8a7e2&tag=googleshopp00-20&linkCode=df0&hvadid=709884460996&hvpos=&hvnetw=g&hvrand=9827606470823910892&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2673443684352&psc=1&hvocijid=9827606470823910892-B0G1CR9S5P-&hvexpln=0&language=pt_BR",
+   "titulo": "Cooktop 4 Bocas a Gás Dako Pratiko com Acendimento Automático e Mega Chama Preto Bivolt | Amazon.com.br",
+   "imagem": "https://image.zst.com.br/A67FAE4DE3D7DEF134D9CBA3D93B7D50_235_235.jpg",
+   "de": 519.0,
+   "alvo": 450
+  },
+  {
+   "id": "bi-cama-solteiro-202612021251",
+   "produtoId": "bi-cama-solteiro",
+   "produtoNome": "Bi Cama Solteiro",
+   "texto": "Bi Cama Solteiro: Cama de Solteiro 88x188cm, Metal, Cabeceira, 300kg | Estrutura metálic por R$ 189,00 na Amazon (R$ 611,00 abaixo do alvo)",
+   "preco": 189,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/Solteiro-88x188cm-Metal-Cabeceira-300kg/dp/B0FZ99Y541/ref=sr_1_31?dib=eyJ2IjoiMSJ9.2Nlj1vJ1PBXNd6tdqGQ6mOb1c18jmGRkLK3r0L6vc_jm0x45RUY0351up_nfzpZ2Pu_PEkf54RyoXrfH-QR0flCLq2VaebvgvV6_8YvpanULaC14Dayr8QqDdVJJ6RTMXXwhukaV0A7_Xxg3j2_jV7b0TrP2OMXpOROB9-WJebFnKMSGRqyp1e-YNAxeVUjEo7QBdIQWNMyu26Ft7zKbStFkPMDcBAmRoHooGrDQsymDOvoQid3IkL-bDWvS91D5l85hQwrslDPIsOAeMDaoB_7VeTWrNgqjmINtntayYP4.Diqj3pb6UILySynt8j60dlTc1c0rLt43lvSOFn_Furw&dib_tag=se&keywords=bicama+solteiro&qid=1796215798&sr=8-31&ufe=app_do%3Aamzn1.fos.fcd6d665-32ba-4479-9f21-b774e276a678",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": null,
+   "titulo": "Cama de Solteiro 88x188cm, Metal, Cabeceira, 300kg | Estrutura metálica resistente com cabeceira, suporta até 300kg e acom...",
+   "imagem": "https://m.media-amazon.com/images/I/81Y3yKHjnbL._AC_UL320_.jpg",
+   "de": 213.73,
+   "alvo": 800
+  },
+  {
+   "id": "fogao-4-bocas-202612021251",
+   "produtoId": "fogao-4-bocas",
+   "produtoNome": "Fogão 4 bocas - Tampo de vidro",
+   "texto": "Fogão 4 bocas - Tampo de vidro: Fogão Esmaltec a Gás 4 Bocas com Mesa de Vidro Temperado Preto IDEAL T por R$ 883,00 na Amazon (caiu 13%)",
+   "preco": 883,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/Fog%C3%A3o-Esmaltec-Ideal-Autom%C3%A1tico-Bivolt/dp/B0FR5C4RYP/ref=sr_1_20?dib=eyJ2IjoiMSJ9.CGmKcjTqhQLkT-9OwjXNE6gbosoK6TLB1ViHpmiT4kZ6vQtfIpYDmolWedEUfHUPMTold1Rf7RhEQrL2O6F_bdXBhM_dsU8uZPO_xQusvGzL2MgbSCRmlEfONqH3O8Akk4tq410XlPMMwC2HH_-5SZcVzjoB2DL9MD88An3J1gMbHpI049pE5dhkCqOhBSOr4uIRzEHOB17yrne0OQCrrwK2SjK1P0i_oVhv34z7suXtpT95jpT9BVn3P2otZJSu1vyg7r_QwwuWikqk03Jo75lo_QgEItWv1E_cd0NOKGA.c72nL8UdUfApkqQZWr0kT-OtOzKJhG1qpRsXLhU09II&dib_tag=se&keywords=Fog%C3%A3o+4+bocas+-+Tampo+de+vidro&qid=1796215814&sr=8-20&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": null,
+   "titulo": "Fogão Esmaltec a Gás 4 Bocas com Mesa de Vidro Temperado Preto IDEAL Top Glass T4VAP Acendimento Automático Forno 50L Bivo...",
+   "imagem": "https://m.media-amazon.com/images/I/41N20N22B4L._AC_UL320_.jpg",
+   "de": 1016.1,
+   "alvo": 800
+  },
+  {
+   "id": "aquecedor-de-agua-a-gas-202612021251",
+   "produtoId": "aquecedor-de-agua-a-gas",
+   "produtoNome": "Aquecedor de Água a gás",
+   "texto": "Aquecedor de Água a gás: Aquecedor Elétrico De Água Versátil Lorenzetti 5500w 127v por R$ 259,80 na Amazon (R$ 940,20 abaixo do alvo)",
+   "preco": 259.8,
+   "loja": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=122125387&channel=1",
+   "criadoEm": "2026-12-02T12:51:04Z",
+   "modelo": null,
+   "titulo": "Aquecedor Elétrico De Água Versátil Lorenzetti 5500w 127v",
+   "imagem": "https://image.zst.com.br/16C26BE0829754189F46375037022C65_235_235.jpg",
+   "de": 332.46,
+   "alvo": 1200
   }
  ],
  "ultimoResumo": "2026-12-02"
