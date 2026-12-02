@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-02T16:45:18Z",
+ "quando": "2026-12-02T16:51:51Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 69,
- "paginas": 73,
- "ofertas": 36,
- "fotos": 36,
+ "buscas": 63,
+ "paginas": 68,
+ "ofertas": 34,
+ "fotos": 34,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -13,11 +13,6 @@
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "cooktop-4-bocas-a-gas",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -52,12 +47,6 @@
    "hits": 12,
    "combinam": 3,
    "ofertas": 13
-  },
-  "cooktop-4-bocas-a-gas": {
-   "modelos": 2,
-   "modelosAchados": 1,
-   "ofertas": 5,
-   "barradasNaTrava": 9
   },
   "air-fryer": {
    "hits": 89,
