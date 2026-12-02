@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T11:45:16Z",
+ "quando": "2026-12-02T12:00:28Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
@@ -39,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 35,
+   "hits": 36,
    "combinam": 4,
    "ofertas": 11
   },
@@ -61,12 +61,12 @@
   },
   "air-fryer": {
    "hits": 90,
-   "combinam": 68,
+   "combinam": 67,
    "ofertas": 20
   },
   "bi-cama-solteiro": {
-   "hits": 24,
-   "combinam": 24,
+   "hits": 25,
+   "combinam": 25,
    "ofertas": 21
   },
   "fogao-4-bocas": {
