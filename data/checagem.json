@@ -1,12 +1,14 @@
 {
- "quando": "2026-12-02T14:15:16Z",
+ "quando": "2026-12-02T14:30:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 49,
- "fotos": 41,
+ "ofertas": 36,
+ "fotos": 36,
  "alertas": 0,
- "semResultado": [],
+ "semResultado": [
+  "tv"
+ ],
  "falhas": [
   {
    "produto": "microondas",
@@ -37,14 +39,14 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 34,
+   "hits": 35,
    "combinam": 4,
    "ofertas": 11
   },
   "lava-loucas": {
    "hits": 38,
    "combinam": 17,
-   "ofertas": 20
+   "ofertas": 18
   },
   "iphone-16-lacrado": {
    "hits": 12,
@@ -58,20 +60,20 @@
    "barradasNaTrava": 9
   },
   "air-fryer": {
-   "hits": 91,
-   "combinam": 68,
+   "hits": 89,
+   "combinam": 67,
    "ofertas": 19
   },
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 17
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 40,
    "combinam": 6,
-   "ofertas": 16,
-   "barradasNaTrava": 4
+   "ofertas": 18,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
@@ -81,6 +83,6 @@
  },
  "pc": {
   "atualizadoEm": "2026-12-02T12:46:55Z",
-  "usado": true
+  "usado": false
  }
 }
