@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-02T13:00:29Z",
+ "quando": "2026-12-02T13:15:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 69,
  "paginas": 73,
- "ofertas": 49,
- "fotos": 41,
+ "ofertas": 50,
+ "fotos": 42,
  "alertas": 0,
  "semResultado": [],
  "falhas": [
@@ -60,12 +60,12 @@
   "air-fryer": {
    "hits": 90,
    "combinam": 68,
-   "ofertas": 20
+   "ofertas": 19
   },
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 19
+   "ofertas": 21
   },
   "fogao-4-bocas": {
    "hits": 40,
