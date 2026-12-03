@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-03T20:30:25Z",
+ "quando": "2026-12-03T20:45:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
  "ofertas": 29,
  "fotos": 29,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -51,7 +51,7 @@
   "fogao-4-bocas": {
    "hits": 41,
    "combinam": 5,
-   "ofertas": 14
+   "ofertas": 11
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
