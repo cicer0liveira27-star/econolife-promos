@@ -1,9 +1,9 @@
 {
- "atualizadoEm": "2026-12-03T18:00:41Z",
+ "atualizadoEm": "2026-12-03T18:15:20Z",
  "status": {
   "resumo": "29 ofertas de lojas confiáveis via Buscapé e Zoom",
   "produtosVerificados": 10,
-  "alertas": 0
+  "alertas": 1
  },
  "itens": {
   "geladeira": {
@@ -18,7 +18,7 @@
      "imagem": "https://image.zst.com.br/E27683F2C31D9E7B5F22C71DC10BF551_235_235.jpg",
      "observacao": "ou 12x de R$ 233,25",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
     },
     {
@@ -31,7 +31,7 @@
      "imagem": "https://image.zst.com.br/5C087F20E580B2952D1EC90E175DB00E_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
     },
     {
@@ -44,21 +44,21 @@
      "imagem": "https://image.zst.com.br/36A9D1CA892B0A32DAE08BA786707921_235_235.jpg",
      "observacao": "ou 8x de R$ 382,37",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
     },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
-     "titulo": "Refrigerador de 02 Portas Electrolux Frost Free com 480 Litros Efficie",
-     "preco": 3760.67,
-     "url": "https://www.buscape.com.br/lead?oid=1431968239&channel=1",
-     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-litros-cor-inox",
-     "imagem": "https://image.zst.com.br/AB3696A84CC5B404ADBBA7C87A68DBA0_235_235.jpg",
-     "observacao": "ou 10x de R$ 395,86",
+     "titulo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S, Inox, ",
+     "preco": 3099.0,
+     "url": "https://www.buscape.com.br/lead?oid=1559544496&channel=1",
+     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-litros-inox",
+     "imagem": "https://image.zst.com.br/661444A1D21A0678313CB02AD6D900E9_235_235.jpg",
+     "observacao": "ou 10x de R$ 326,21",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
-     "modelo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)"
+     "encontradoEm": "2026-12-03T18:15:20Z",
+     "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
     }
    ],
    "historico": [
@@ -208,7 +208,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "lava-loucas": {
    "ofertas": [
@@ -216,13 +216,13 @@
      "loja": "Amazon",
      "vendedor": null,
      "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
-     "preco": 1834.98,
+     "preco": 1743.23,
      "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
      "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
      "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -234,7 +234,7 @@
      "imagem": "https://image.zst.com.br/388A70EF04BEFC7B35A351C197F90763_235_235.jpg",
      "observacao": "ou 10x de R$ 195,90",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Americanas",
@@ -246,7 +246,7 @@
      "imagem": "https://image.zst.com.br/E34CD54A81611FC5523DC740FC985483_235_235.jpg",
      "observacao": "ou 8x de R$ 255,24",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Fast Shop",
@@ -258,7 +258,7 @@
      "imagem": "https://i.zst.com.br/thumbs/49/a/36/-1744573470.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Electrolux",
@@ -270,7 +270,7 @@
      "imagem": "https://image.zst.com.br/875E8BB7A4660BBE4668F780990859A3_235_235.jpg",
      "observacao": "ou 14x de R$ 142,78",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     }
    ],
    "historico": [
@@ -420,7 +420,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "lavadora": {
    "ofertas": [
@@ -428,13 +428,13 @@
      "loja": "Amazon",
      "vendedor": null,
      "titulo": "Lava & Seca 11 Kg Samsung SmartThings Inox Look com 12 Programas de Lavagem - 110V",
-     "preco": 3699.0,
+     "preco": 3514.05,
      "url": "https://www.buscape.com.br/lead?oid=930741537&channel=1",
      "pagina": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11t",
      "imagem": "https://image.zst.com.br/69C685898BF4AF662AA335AE54846A56_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -446,7 +446,7 @@
      "imagem": "https://image.zst.com.br/8A900749114F1875A32DB0C5A54FEEFC_235_235.jpg",
      "observacao": "ou 10x de R$ 419,90",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Fast Shop",
@@ -458,7 +458,7 @@
      "imagem": "https://image.zst.com.br/E98C776A205AFF90B4CEDF8CC8B53F13_235_235.jpg",
      "observacao": "ou 8x de R$ 745,26",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     }
    ],
    "historico": [
@@ -608,7 +608,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "microondas": {
    "ofertas": [
@@ -622,7 +622,7 @@
      "imagem": "https://image.zst.com.br/2EC29255A1876F447F0FAF812F735238_235_235.jpg",
      "observacao": "ou 6x de R$ 123,17",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -635,7 +635,7 @@
      "imagem": "https://i.zst.com.br/thumbs/49/8/30/-1750332514.jpg",
      "observacao": "ou 8x de R$ 93,62",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -648,7 +648,7 @@
      "imagem": "https://image.zst.com.br/BA6B2639BDFD6D1174D690B15EBED6A8_235_235.jpg",
      "observacao": "ou 13x de R$ 57,61",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -661,7 +661,7 @@
      "imagem": "https://i.zst.com.br/thumbs/49/2a/38/-1748774156.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     }
    ],
@@ -812,7 +812,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "tv": {
    "ofertas": [
@@ -883,7 +883,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "ventilador": {
    "ofertas": [
@@ -897,7 +897,7 @@
      "imagem": "https://image.zst.com.br/19AF806CE7991C409A79FBCC9C575622_235_235.jpg",
      "observacao": "ou 2x de R$ 67,90",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
     },
     {
@@ -910,7 +910,7 @@
      "imagem": "https://image.zst.com.br/6DC9A3E977C4290F3A958AEED51A441B_235_235.jpg",
      "observacao": "ou 2x de R$ 83,45",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
     }
    ],
@@ -1061,7 +1061,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "forno-de-embutir-eletrico": {
    "ofertas": [
@@ -1075,7 +1075,7 @@
      "imagem": "https://image.zst.com.br/75754789BB5E2C152A436CF60B6400CE_235_235.jpg",
      "observacao": "ou 9x de R$ 122,21",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "https://www.amazon.com.br/Embutir-El%C3%A9trico-Dako-Supreme-Anal%C3%B3gico/dp/B0GL28Z6ZF/ref=asc_df_B0GL28Z6ZF?mcid=061fe007c99a3b45908f4ced70de1957&tag=googleshopp00-20&linkCode=df0&hvadid=796541962718&hvpos=&hvnetw=g&hvrand=14478734409844394856&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2521480149047&psc=1&hvocijid=14478734409844394856-B0GL28Z6ZF-&hvexpln=0&language=pt_BR"
     },
     {
@@ -1088,7 +1088,7 @@
      "imagem": "https://image.zst.com.br/4D40E3B8B0C6D7C5485F07CFBE333A57_235_235.jpg",
      "observacao": "ou 8x de R$ 193,46",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z",
+     "encontradoEm": "2026-12-03T18:15:20Z",
      "modelo": "https://www.amazon.com.br/Embutir-El%C3%A9trico-Dako-Supreme-Anal%C3%B3gico/dp/B0GL28Z6ZF/ref=asc_df_B0GL28Z6ZF?mcid=061fe007c99a3b45908f4ced70de1957&tag=googleshopp00-20&linkCode=df0&hvadid=796541962718&hvpos=&hvnetw=g&hvrand=14478734409844394856&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2521480149047&psc=1&hvocijid=14478734409844394856-B0GL28Z6ZF-&hvexpln=0&language=pt_BR"
     }
    ],
@@ -1239,7 +1239,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "bi-cama-solteiro": {
    "ofertas": [
@@ -1253,7 +1253,7 @@
      "imagem": "https://image.zst.com.br/08AA83274E9234B03D6DF219DBBC07F2_235_235.jpg",
      "observacao": "ou 4x de R$ 59,37",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -1265,7 +1265,7 @@
      "imagem": "https://image.zst.com.br/D2A354214AAB97936E6C52D20E4F6518_235_235.jpg",
      "observacao": "ou 3x de R$ 83,33",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Amazon",
@@ -1277,7 +1277,7 @@
      "imagem": "https://image.zst.com.br/1964701D533B2D9393AC76B64DBD16EE_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Webcontinental",
@@ -1289,7 +1289,7 @@
      "imagem": "https://image.zst.com.br/5B570B620D0951C05C0F81DAACB263B0_235_235.jpg",
      "observacao": "ou 3x de R$ 103,33",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     }
    ],
    "historico": [
@@ -1364,7 +1364,7 @@
      "loja": "Americanas"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "fogao-4-bocas": {
    "ofertas": [
@@ -1378,19 +1378,19 @@
      "imagem": "https://image.zst.com.br/1E79FF7C85E05EE2C2F26A301105504E_235_235.jpg",
      "observacao": "ou 9x de R$ 125,44",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Amazon",
      "vendedor": null,
-     "titulo": "Fogão 4 bocas Dako Supreme Glass Preto Mesa de Vidro",
-     "preco": 1030.65,
-     "url": "https://www.buscape.com.br/lead?oid=1480547695&channel=1",
-     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-glass-4-bocas-acendimento-automatico",
-     "imagem": "https://image.zst.com.br/C5581CF7F9AADAA7A49B78DA158D1E58_235_235.jpg",
+     "titulo": "Fogão 4 Bocas Dako Supreme com Mesa em Inox e Acendimento Automático, Branco, Bivolt, 60 Litros, 28,7 kg",
+     "preco": 1039.72,
+     "url": "https://www.buscape.com.br/lead?oid=1480547645&channel=1",
+     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
+     "imagem": "https://image.zst.com.br/3B8556B0D1C0BF1707D824D7AA8A46A4_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Webcontinental",
@@ -1402,7 +1402,7 @@
      "imagem": "https://image.zst.com.br/76539BCE897E709E7B6FE2CDB5B8C769_235_235.jpg",
      "observacao": "ou 8x de R$ 217,93",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     }
    ],
    "historico": [
@@ -1442,7 +1442,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   },
   "aquecedor-de-agua-a-gas": {
    "ofertas": [
@@ -1456,7 +1456,7 @@
      "imagem": "https://image.zst.com.br/8D14248FA27CE070A0925E990505A042_235_235.jpg",
      "observacao": "ou 4x de R$ 87,49",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     },
     {
      "loja": "Amazon",
@@ -1468,7 +1468,7 @@
      "imagem": "https://image.zst.com.br/141FAAEA863CAD0BBC7B9FD545696AE0_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-03T18:00:41Z"
+     "encontradoEm": "2026-12-03T18:15:20Z"
     }
    ],
    "historico": [
@@ -1493,26 +1493,10 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-03T18:00:41Z"
+   "ultimaBusca": "2026-12-03T18:15:20Z"
   }
  },
  "alertas": [
-  {
-   "id": "lavadora-tg-ofertasdodia-491723",
-   "produtoId": "lavadora",
-   "produtoNome": "Lava e Seca",
-   "texto": "Lava e Seca: 💥 Lavadora de Alta Pressão Electrolux, 1650 PSI, 110 volts, 1400 W por R$ 299,00 (canal OFERTAS DO DIA)",
-   "titulo": "💥 Lavadora de Alta Pressão Electrolux, 1650 PSI, 110 volts, 1400 W",
-   "preco": 299.0,
-   "loja": "via OFERTAS DO DIA",
-   "url": "https://cupom.cc/OMT6bt3H",
-   "post": "https://t.me/ofertasdodia/491723",
-   "imagem": "https://cdn1.telesco.pe/file/T0iP0ULKcugVuAFJmMm84whxS8fbrglowmCPuXVzZUSeQPmzcQe8doVHexJU_up1O8umV0BLcuA3rEFL6v_6nYA8ivlA2rKCpmFVerk1PY0Q1DyNztWVmT3NT-pp2k_FJo-UkI_TDIyGYGRJxpl8_jSVwfhT-nsyPCHs8xHqHpddcSdBD1gbMvz_dB3T9a7t3pp6h7hAcGevHSsUzMlR-o-XQIUnYl3z741X8Dc4Q48aITU1SRA6xfwXzRWCIDKJKiChWHtryPlRNQVThdyzOI9HinAlNbTMxe4VgE4lkJNV4X1gxuH2jhXZNi0JJR4OYKPwX4XnYZGNRnfhwkOyOA.jpg",
-   "de": 3239.1,
-   "alvo": 3000,
-   "criadoEm": "2026-11-27T16:19:01Z",
-   "origem": "telegram"
-  },
   {
    "id": "lava-loucas-tg-ofertasdodia-491723",
    "produtoId": "lava-loucas",
@@ -4568,6 +4552,21 @@
    "alvo": 3000,
    "criadoEm": "2026-12-03T17:18:20Z",
    "origem": "telegram"
+  },
+  {
+   "id": "lava-loucas-202612031815",
+   "produtoId": "lava-loucas",
+   "produtoNome": "Lava-louças",
+   "texto": "Lava-louças: Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com  por R$ 1.743,23 na Amazon (R$ 656,77 abaixo do alvo)",
+   "preco": 1743.23,
+   "loja": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
+   "criadoEm": "2026-12-03T18:15:20Z",
+   "modelo": null,
+   "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
+   "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
+   "de": 1834.98,
+   "alvo": 2400
   }
  ],
  "ultimoResumo": "2026-12-03"
