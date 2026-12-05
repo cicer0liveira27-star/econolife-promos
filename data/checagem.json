@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-05T22:45:18Z",
+ "quando": "2026-12-05T23:00:24Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
  "ofertas": 30,
  "fotos": 30,
- "alertas": 1,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -52,7 +52,7 @@
    "hits": 39,
    "combinam": 6,
    "ofertas": 17,
-   "barradasNaTrava": 4
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
