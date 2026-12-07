@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-07T00:45:23Z",
+ "quando": "2026-12-07T01:00:23Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
@@ -34,7 +34,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 38,
+   "hits": 37,
    "combinam": 4,
    "ofertas": 13
   },
@@ -44,15 +44,14 @@
    "ofertas": 21
   },
   "bi-cama-solteiro": {
-   "hits": 24,
-   "combinam": 24,
+   "hits": 25,
+   "combinam": 25,
    "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 39,
    "combinam": 6,
-   "ofertas": 17,
-   "barradasNaTrava": 2
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
