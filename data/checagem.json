@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-07T22:43:47Z",
+ "quando": "2026-12-07T23:00:27Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
+ "buscas": 49,
  "paginas": 54,
- "ofertas": 31,
- "fotos": 31,
+ "ofertas": 30,
+ "fotos": 30,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -14,13 +14,18 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "tv",
+   "onde": "https://www.zoom.com.br",
+   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 14,
+   "ofertas": 9,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -46,12 +51,12 @@
   "bi-cama-solteiro": {
    "hits": 24,
    "combinam": 24,
-   "ofertas": 21
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 5,
-   "ofertas": 15,
+   "hits": 38,
+   "combinam": 4,
+   "ofertas": 13,
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
