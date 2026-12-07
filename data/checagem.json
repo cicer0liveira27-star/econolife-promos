@@ -1,7 +1,7 @@
 {
- "quando": "2026-12-07T23:00:27Z",
+ "quando": "2026-12-07T23:15:18Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 49,
+ "buscas": 51,
  "paginas": 54,
  "ofertas": 30,
  "fotos": 30,
@@ -14,18 +14,13 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "tv",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 9,
+   "ofertas": 14,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -54,9 +49,9 @@
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 38,
-   "combinam": 4,
-   "ofertas": 13,
+   "hits": 37,
+   "combinam": 5,
+   "ofertas": 15,
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
