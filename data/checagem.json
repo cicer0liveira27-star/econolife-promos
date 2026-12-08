@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-08T19:45:17Z",
+ "quando": "2026-12-08T20:00:27Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 50,
+ "paginas": 54,
  "ofertas": 29,
  "fotos": 29,
- "alertas": 1,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -14,26 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ll08s-inox",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-10-servicos-electrolux-ls10e-inox-c",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automa",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -61,7 +41,7 @@
   "lava-loucas": {
    "hits": 37,
    "combinam": 17,
-   "ofertas": 0
+   "ofertas": 22
   },
   "bi-cama-solteiro": {
    "hits": 22,
@@ -71,7 +51,7 @@
   "fogao-4-bocas": {
    "hits": 37,
    "combinam": 7,
-   "ofertas": 6,
+   "ofertas": 12,
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
