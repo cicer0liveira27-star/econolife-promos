@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-08T18:30:24Z",
+ "quando": "2026-12-08T18:45:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 48,
- "ofertas": 26,
- "fotos": 26,
+ "paginas": 54,
+ "ofertas": 27,
+ "fotos": 27,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -14,16 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "/lavadora-roupas/lava-e-seca-samsung-13kg-eco-bubble-smart-a",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "/lavadora-roupas/lava-e-seca-samsung-11kg-wd11m4473px",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -44,9 +34,9 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 0,
-   "combinam": 0,
-   "exemplos": []
+   "hits": 37,
+   "combinam": 4,
+   "ofertas": 12
   },
   "lava-loucas": {
    "hits": 37,
@@ -61,7 +51,7 @@
   "fogao-4-bocas": {
    "hits": 37,
    "combinam": 6,
-   "ofertas": 13,
+   "ofertas": 14,
    "barradasNaTrava": 4
   },
   "aquecedor-de-agua-a-gas": {
