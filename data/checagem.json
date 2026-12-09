@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-09T19:15:18Z",
+ "quando": "2026-12-09T19:30:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
- "alertas": 0,
+ "ofertas": 30,
+ "fotos": 30,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -39,19 +39,20 @@
    "ofertas": 13
   },
   "lava-loucas": {
-   "hits": 37,
+   "hits": 38,
    "combinam": 17,
    "ofertas": 22
   },
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 22
+   "ofertas": 21
   },
   "fogao-4-bocas": {
    "hits": 36,
-   "combinam": 5,
-   "ofertas": 12
+   "combinam": 6,
+   "ofertas": 15,
+   "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
