@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-10T04:45:17Z",
+ "quando": "2026-12-10T05:00:31Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
- "alertas": 1,
+ "ofertas": 30,
+ "fotos": 30,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -44,9 +44,9 @@
    "ofertas": 22
   },
   "bi-cama-solteiro": {
-   "hits": 25,
-   "combinam": 25,
-   "ofertas": 19
+   "hits": 24,
+   "combinam": 24,
+   "ofertas": 22
   },
   "fogao-4-bocas": {
    "hits": 36,
