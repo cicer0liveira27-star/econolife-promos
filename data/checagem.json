@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-10T20:15:16Z",
+ "quando": "2026-12-10T20:30:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
+ "ofertas": 30,
+ "fotos": 30,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -49,8 +49,8 @@
    "ofertas": 18
   },
   "fogao-4-bocas": {
-   "hits": 35,
-   "combinam": 7,
+   "hits": 36,
+   "combinam": 5,
    "ofertas": 15,
    "barradasNaTrava": 1
   },
