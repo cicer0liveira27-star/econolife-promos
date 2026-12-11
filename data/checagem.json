@@ -1,19 +1,35 @@
 {
- "quando": "2026-12-11T19:15:16Z",
+ "quando": "2026-12-11T19:30:20Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
+ "buscas": 47,
+ "paginas": 46,
+ "ofertas": 26,
+ "fotos": 26,
  "alertas": 0,
  "semResultado": [
-  "tv"
+  "tv",
+  "ventilador"
  ],
  "falhas": [
+  {
+   "produto": "geladeira",
+   "onde": "/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-",
+   "motivo": "HTTP Error 504: Gateway Timeout"
+  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "lavadora",
+   "onde": "https://www.buscape.com.br",
+   "motivo": "HTTP Error 504: Gateway Timeout"
+  },
+  {
+   "produto": "ventilador",
+   "onde": "amazon.com.br",
+   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
@@ -21,12 +37,12 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 15,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 1,
-   "ofertas": 6
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -46,12 +62,13 @@
   "bi-cama-solteiro": {
    "hits": 24,
    "combinam": 24,
-   "ofertas": 21
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 5,
-   "ofertas": 11
+   "hits": 36,
+   "combinam": 6,
+   "ofertas": 15,
+   "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
