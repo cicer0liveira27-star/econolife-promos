@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-12T16:45:14Z",
+ "atualizadoEm": "2026-12-12T17:00:23Z",
  "status": {
-  "resumo": "28 ofertas de lojas confiáveis via Buscapé e Zoom",
+  "resumo": "0 ofertas de lojas confiáveis via Buscapé e Zoom",
   "produtosVerificados": 10,
   "alertas": 0
  },
@@ -253,7 +253,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "lava-loucas": {
    "ofertas": [
@@ -510,7 +510,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "lavadora": {
    "ofertas": [
@@ -743,7 +743,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "microondas": {
    "ofertas": [
@@ -992,7 +992,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "tv": {
    "ofertas": [
@@ -1063,7 +1063,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "ventilador": {
    "ofertas": [
@@ -1286,7 +1286,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "forno-de-embutir-eletrico": {
    "ofertas": [
@@ -1509,7 +1509,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "bi-cama-solteiro": {
    "ofertas": [
@@ -1667,7 +1667,7 @@
      "loja": "Americanas"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "fogao-4-bocas": {
    "ofertas": [
@@ -1790,7 +1790,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   },
   "aquecedor-de-agua-a-gas": {
    "ofertas": [
@@ -1886,25 +1886,10 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-12T16:45:14Z"
+   "ultimaBusca": "2026-12-12T17:00:23Z"
   }
  },
  "alertas": [
-  {
-   "id": "microondas-202611300530",
-   "produtoId": "microondas",
-   "produtoNome": "Micro-ondas",
-   "texto": "Micro-ondas: Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e F por R$ 591,85 na Amazon (caiu 9%)",
-   "preco": 591.85,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=650773884&channel=1",
-   "criadoEm": "2026-11-30T05:30:22Z",
-   "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V",
-   "titulo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V",
-   "imagem": "https://image.zst.com.br/58FBA49073E6DDA655FE76E9FB26A6FB_235_235.jpg",
-   "de": 648.0,
-   "alvo": 480
-  },
   {
    "id": "iphone-16-lacrado-202611300615",
    "produtoId": "iphone-16-lacrado",
@@ -5001,6 +4986,22 @@
    "de": 3514.05,
    "alvo": 3000,
    "criadoEm": "2026-12-12T16:49:28Z",
+   "origem": "telegram"
+  },
+  {
+   "id": "lavadora-tg-promotop-263940",
+   "produtoId": "lavadora",
+   "produtoNome": "Lava e Seca",
+   "texto": "Lava e Seca: CHEGA DE DISCUTIR QUEM VAI LAVAR! 😂 por R$ 2.479,20 (canal [CANAL] PromoTop 💥)",
+   "titulo": "CHEGA DE DISCUTIR QUEM VAI LAVAR! 😂",
+   "preco": 2479.2,
+   "loja": "via [CANAL] PromoTop 💥",
+   "url": "https://i.promotop.net/S1Ymp",
+   "post": "https://t.me/promotop/263940",
+   "imagem": "https://cdn1.telesco.pe/file/MHSLhVguwnyLsrRlo_8LE0RI-yVthTkTOlH1GyHowZj4uWp27KU0C2dmvGaPgWjck5ZBm5gdyE4kHqdr2pfsoJuBezssH7NOMfE9XhEnbc0z7_0dT588btve5a-ZdbH9rUxbMZYkIuIT4ryJ6zGn8GKFr9oY3_SITexqh91skAesI4eLQddhJTwoekBGJHqtPO-MZ0yhN6EdZI6lJ2O3sBei9Y7BH3hVM_VCgEHH8yxsPG1ID9gfLJjVfEsRjGm8ZjRA6aCrWJhtn-BOm4zoflKwJnvbmS8059oWweJ3ebr3QKNWUoU-bDiLwOMMkHI4y1huvBgdOSRx9UHMgIwMeA.jpg",
+   "de": 3514.05,
+   "alvo": 3000,
+   "criadoEm": "2026-12-12T17:00:30Z",
    "origem": "telegram"
   }
  ],
