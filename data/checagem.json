@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-12T00:00:25Z",
+ "quando": "2026-12-12T00:15:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 54,
  "ofertas": 29,
  "fotos": 29,
  "alertas": 0,
@@ -25,8 +25,8 @@
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 0,
-   "ofertas": 0
+   "modelosAchados": 1,
+   "ofertas": 6
   },
   "tv": {
    "hits": 0,
