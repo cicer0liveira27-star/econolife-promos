@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-12T19:00:23Z",
+ "quando": "2026-12-12T19:15:16Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 52,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -34,8 +34,8 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 30,
-   "combinam": 18,
+   "hits": 36,
+   "combinam": 3,
    "ofertas": 11
   },
   "lava-loucas": {
