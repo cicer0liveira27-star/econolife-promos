@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-12T16:15:15Z",
+ "quando": "2026-12-12T16:30:24Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
- "alertas": 1,
+ "paginas": 46,
+ "ofertas": 28,
+ "fotos": 28,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -19,8 +19,8 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 3,
-   "ofertas": 15,
+   "modelosAchados": 2,
+   "ofertas": 10,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -34,28 +34,32 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 38,
+   "hits": 37,
    "combinam": 4,
    "ofertas": 12
   },
   "lava-loucas": {
-   "hits": 37,
-   "combinam": 16,
-   "ofertas": 23
+   "hits": 30,
+   "combinam": 11,
+   "ofertas": 21
   },
   "bi-cama-solteiro": {
-   "hits": 25,
-   "combinam": 25,
+   "hits": 24,
+   "combinam": 24,
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 6,
-   "ofertas": 12,
-   "barradasNaTrava": 1
+   "hits": 9,
+   "combinam": 0,
+   "exemplos": [
+    "Fogão 5 bocas Consul mesa de vidro preto - CFS5VBE, Bivolt",
+    "Fogão 5 Bocas Com Mesa De Vidro Milão Glass 300001768 Atlas ",
+    "Cooktop Fogão A Gás 73x46cm 5 Bocas Vidro Bivolt - Consul, P",
+    "Fogão Mueller 5 Bocas Decorato Vetro Inox Com Mesa De Vidro "
+   ]
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 17,
+   "hits": 15,
    "combinam": 6,
    "ofertas": 4
   }
