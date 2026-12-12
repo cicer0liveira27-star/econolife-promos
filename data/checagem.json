@@ -1,24 +1,18 @@
 {
- "quando": "2026-12-12T11:00:23Z",
+ "quando": "2026-12-12T11:15:15Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 53,
- "paginas": 50,
- "ofertas": 26,
- "fotos": 26,
+ "buscas": 51,
+ "paginas": 53,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
-  "tv",
-  "forno-de-embutir-eletrico"
+  "tv"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "forno-de-embutir-eletrico",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -27,12 +21,12 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 15,
-   "barradasNaTrava": 1
+   "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 0,
-   "ofertas": 0
+   "modelosAchados": 1,
+   "ofertas": 6
   },
   "tv": {
    "hits": 0,
@@ -45,9 +39,9 @@
    "ofertas": 13
   },
   "lava-loucas": {
-   "hits": 35,
-   "combinam": 15,
-   "ofertas": 21
+   "hits": 37,
+   "combinam": 16,
+   "ofertas": 23
   },
   "bi-cama-solteiro": {
    "hits": 25,
