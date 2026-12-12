@@ -1,20 +1,15 @@
 {
- "quando": "2026-12-12T13:45:14Z",
+ "quando": "2026-12-12T14:00:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 52,
- "ofertas": 27,
- "fotos": 27,
- "alertas": 0,
+ "paginas": 54,
+ "ofertas": 28,
+ "fotos": 28,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
  "falhas": [
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-",
-   "motivo": "HTTP Error 503: Service Unavailable"
-  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
@@ -54,7 +49,7 @@
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
+   "hits": 38,
    "combinam": 5,
    "ofertas": 12
   },
