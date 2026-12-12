@@ -1,18 +1,24 @@
 {
- "quando": "2026-12-12T10:45:20Z",
+ "quando": "2026-12-12T11:00:23Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 52,
- "ofertas": 28,
- "fotos": 28,
+ "buscas": 53,
+ "paginas": 50,
+ "ofertas": 26,
+ "fotos": 26,
  "alertas": 0,
  "semResultado": [
-  "tv"
+  "tv",
+  "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
+   "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "forno-de-embutir-eletrico",
+   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -21,12 +27,12 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 15,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 1,
-   "ofertas": 6
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -39,9 +45,9 @@
    "ofertas": 13
   },
   "lava-loucas": {
-   "hits": 37,
-   "combinam": 16,
-   "ofertas": 23
+   "hits": 35,
+   "combinam": 15,
+   "ofertas": 21
   },
   "bi-cama-solteiro": {
    "hits": 25,
@@ -49,10 +55,9 @@
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 6,
-   "ofertas": 15,
-   "barradasNaTrava": 2
+   "hits": 36,
+   "combinam": 5,
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
