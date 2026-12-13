@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-13T01:45:21Z",
+ "quando": "2026-12-13T02:00:25Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 49,
+ "paginas": 50,
  "ofertas": 27,
  "fotos": 27,
- "alertas": 1,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -19,8 +19,8 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 2,
-   "ofertas": 10,
+   "modelosAchados": 3,
+   "ofertas": 15,
    "barradasNaTrava": 2
   },
   "microondas": {
