@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-13T23:00:24Z",
+ "quando": "2026-12-13T23:15:17Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 55,
- "paginas": 48,
+ "buscas": 53,
+ "paginas": 51,
  "ofertas": 27,
  "fotos": 27,
  "alertas": 0,
@@ -10,21 +10,6 @@
   "tv"
  ],
  "falhas": [
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-tf70s-frost-free-duplex-431-",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
@@ -36,7 +21,7 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 15,
-   "barradasNaTrava": 1
+   "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
