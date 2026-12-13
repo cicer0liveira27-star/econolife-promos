@@ -1,30 +1,18 @@
 {
- "quando": "2026-12-13T02:15:22Z",
+ "quando": "2026-12-13T02:30:27Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 53,
- "paginas": 48,
- "ofertas": 25,
- "fotos": 25,
- "alertas": 0,
+ "buscas": 51,
+ "paginas": 52,
+ "ofertas": 28,
+ "fotos": 28,
+ "alertas": 1,
  "semResultado": [
-  "tv",
-  "ventilador",
-  "forno-de-embutir-eletrico"
+  "tv"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "ventilador",
-   "onde": "amazon.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "forno-de-embutir-eletrico",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -37,8 +25,8 @@
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 0,
-   "ofertas": 0
+   "modelosAchados": 1,
+   "ofertas": 6
   },
   "tv": {
    "hits": 0,
@@ -58,10 +46,10 @@
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 21
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 36,
+   "hits": 37,
    "combinam": 5,
    "ofertas": 12
   },
