@@ -1,15 +1,30 @@
 {
- "quando": "2026-12-13T22:45:16Z",
+ "quando": "2026-12-13T23:00:24Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 52,
- "ofertas": 28,
- "fotos": 28,
+ "buscas": 55,
+ "paginas": 48,
+ "ofertas": 27,
+ "fotos": 27,
  "alertas": 0,
  "semResultado": [
   "tv"
  ],
  "falhas": [
+  {
+   "produto": "geladeira",
+   "onde": "/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-",
+   "motivo": "HTTP Error 500: Internal Server Error"
+  },
+  {
+   "produto": "geladeira",
+   "onde": "/geladeira/geladeira-electrolux-tf70s-frost-free-duplex-431-",
+   "motivo": "HTTP Error 500: Internal Server Error"
+  },
+  {
+   "produto": "geladeira",
+   "onde": "/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-",
+   "motivo": "HTTP Error 504: Gateway Timeout"
+  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
@@ -21,7 +36,7 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 15,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   },
   "microondas": {
    "modelos": 1,
@@ -39,22 +54,23 @@
    "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 36,
-   "combinam": 16,
+   "hits": 34,
+   "combinam": 14,
    "ofertas": 23
   },
   "bi-cama-solteiro": {
-   "hits": 25,
-   "combinam": 25,
-   "ofertas": 19
+   "hits": 13,
+   "combinam": 13,
+   "ofertas": 17
   },
   "fogao-4-bocas": {
-   "hits": 35,
-   "combinam": 6,
-   "ofertas": 12
+   "hits": 32,
+   "combinam": 5,
+   "ofertas": 12,
+   "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 17,
+   "hits": 15,
    "combinam": 6,
    "ofertas": 4
   }
