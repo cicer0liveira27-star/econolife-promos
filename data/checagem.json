@@ -1,18 +1,24 @@
 {
- "quando": "2026-12-13T08:45:15Z",
+ "quando": "2026-12-13T09:00:24Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 52,
- "ofertas": 29,
- "fotos": 29,
+ "buscas": 53,
+ "paginas": 49,
+ "ofertas": 26,
+ "fotos": 26,
  "alertas": 0,
  "semResultado": [
-  "tv"
+  "tv",
+  "ventilador"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
+   "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "ventilador",
+   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -39,14 +45,14 @@
    "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 37,
-   "combinam": 16,
+   "hits": 35,
+   "combinam": 14,
    "ofertas": 22
   },
   "bi-cama-solteiro": {
-   "hits": 25,
-   "combinam": 25,
-   "ofertas": 18
+   "hits": 24,
+   "combinam": 24,
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 36,
