@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-13T06:30:21Z",
+ "quando": "2026-12-13T06:45:16Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 54,
- "paginas": 47,
- "ofertas": 28,
- "fotos": 28,
- "alertas": 0,
+ "buscas": 51,
+ "paginas": 49,
+ "ofertas": 29,
+ "fotos": 29,
+ "alertas": 1,
  "semResultado": [
   "tv",
   "ventilador"
@@ -25,14 +25,14 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 1,
-   "ofertas": 6,
+   "modelosAchados": 3,
+   "ofertas": 15,
    "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 1,
-   "ofertas": 6
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -52,7 +52,7 @@
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 19
+   "ofertas": 21
   },
   "fogao-4-bocas": {
    "hits": 28,
