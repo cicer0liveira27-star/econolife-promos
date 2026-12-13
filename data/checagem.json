@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-13T15:30:20Z",
+ "quando": "2026-12-13T15:45:15Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 53,
+ "buscas": 51,
  "paginas": 51,
  "ofertas": 28,
  "fotos": 28,
- "alertas": 1,
+ "alertas": 0,
  "semResultado": [
   "tv"
  ],
@@ -19,9 +19,9 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 2,
-   "ofertas": 9,
-   "barradasNaTrava": 1
+   "modelosAchados": 3,
+   "ofertas": 15,
+   "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
@@ -55,8 +55,8 @@
    "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 15,
-   "combinam": 5,
+   "hits": 14,
+   "combinam": 6,
    "ofertas": 4
   }
  },
