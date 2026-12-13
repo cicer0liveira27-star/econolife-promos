@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-13T07:15:16Z",
+ "quando": "2026-12-13T07:30:18Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 52,
+ "buscas": 53,
+ "paginas": 50,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -34,9 +34,9 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
-   "combinam": 3,
-   "ofertas": 11
+   "hits": 32,
+   "combinam": 1,
+   "ofertas": 4
   },
   "lava-loucas": {
    "hits": 37,
@@ -49,7 +49,7 @@
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 36,
+   "hits": 35,
    "combinam": 5,
    "ofertas": 12
   },
