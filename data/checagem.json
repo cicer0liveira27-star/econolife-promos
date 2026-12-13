@@ -1,24 +1,18 @@
 {
- "quando": "2026-12-13T06:45:16Z",
+ "quando": "2026-12-13T07:00:28Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 49,
- "ofertas": 29,
- "fotos": 29,
- "alertas": 1,
+ "buscas": 54,
+ "paginas": 51,
+ "ofertas": 28,
+ "fotos": 28,
+ "alertas": 0,
  "semResultado": [
-  "tv",
-  "ventilador"
+  "tv"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "ventilador",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -31,8 +25,8 @@
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 0,
-   "ofertas": 0
+   "modelosAchados": 1,
+   "ofertas": 6
   },
   "tv": {
    "hits": 0,
@@ -40,25 +34,24 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 38,
+   "hits": 39,
    "combinam": 3,
    "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 39,
-   "combinam": 14,
-   "ofertas": 21
+   "hits": 37,
+   "combinam": 16,
+   "ofertas": 22
   },
   "bi-cama-solteiro": {
    "hits": 25,
    "combinam": 25,
-   "ofertas": 21
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 28,
+   "hits": 36,
    "combinam": 5,
-   "ofertas": 14,
-   "barradasNaTrava": 1
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
