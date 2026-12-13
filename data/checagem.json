@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-13T05:45:15Z",
+ "quando": "2026-12-13T06:00:27Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 55,
- "paginas": 47,
+ "buscas": 52,
+ "paginas": 50,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -19,8 +19,8 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 2,
-   "ofertas": 10,
+   "modelosAchados": 3,
+   "ofertas": 15,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -34,24 +34,24 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 35,
+   "hits": 36,
    "combinam": 3,
    "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 29,
+   "hits": 31,
    "combinam": 11,
    "ofertas": 21
   },
   "bi-cama-solteiro": {
-   "hits": 24,
-   "combinam": 24,
+   "hits": 23,
+   "combinam": 23,
    "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 28,
-   "combinam": 6,
-   "ofertas": 15,
+   "hits": 22,
+   "combinam": 5,
+   "ofertas": 12,
    "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
