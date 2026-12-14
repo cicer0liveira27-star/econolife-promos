@@ -1,24 +1,18 @@
 {
- "quando": "2026-12-14T10:00:25Z",
+ "quando": "2026-12-14T10:15:17Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 53,
- "paginas": 51,
- "ofertas": 26,
- "fotos": 26,
+ "buscas": 51,
+ "paginas": 52,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
-  "tv",
-  "forno-de-embutir-eletrico"
+  "tv"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "forno-de-embutir-eletrico",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
