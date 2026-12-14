@@ -1,14 +1,15 @@
 {
- "quando": "2026-12-14T04:30:19Z",
+ "quando": "2026-12-14T04:45:23Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 52,
- "paginas": 48,
- "ofertas": 28,
- "fotos": 28,
+ "buscas": 54,
+ "paginas": 45,
+ "ofertas": 22,
+ "fotos": 22,
  "alertas": 0,
  "semResultado": [
   "tv",
-  "ventilador"
+  "ventilador",
+  "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
@@ -18,6 +19,11 @@
   },
   {
    "produto": "ventilador",
+   "onde": "amazon.com.br",
+   "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "forno-de-embutir-eletrico",
    "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
@@ -40,30 +46,30 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 35,
-   "combinam": 3,
-   "ofertas": 11
+   "hits": 25,
+   "combinam": 1,
+   "ofertas": 4
   },
   "lava-loucas": {
-   "hits": 28,
-   "combinam": 9,
-   "ofertas": 19
+   "hits": 31,
+   "combinam": 13,
+   "ofertas": 23
   },
   "bi-cama-solteiro": {
-   "hits": 24,
-   "combinam": 24,
-   "ofertas": 21
+   "hits": 23,
+   "combinam": 23,
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 24,
-   "combinam": 4,
-   "ofertas": 10,
+   "hits": 35,
+   "combinam": 5,
+   "ofertas": 12,
    "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 7,
-   "combinam": 3,
-   "ofertas": 3
+   "hits": 16,
+   "combinam": 6,
+   "ofertas": 4
   }
  },
  "pc": {
