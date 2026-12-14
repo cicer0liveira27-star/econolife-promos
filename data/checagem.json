@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-14T09:15:15Z",
+ "quando": "2026-12-14T09:30:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 51,
- "ofertas": 28,
- "fotos": 28,
+ "paginas": 48,
+ "ofertas": 29,
+ "fotos": 29,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -46,16 +46,21 @@
   "bi-cama-solteiro": {
    "hits": 24,
    "combinam": 24,
-   "ofertas": 21
+   "ofertas": 18
   },
   "fogao-4-bocas": {
-   "hits": 36,
-   "combinam": 5,
-   "ofertas": 12
+   "hits": 10,
+   "combinam": 0,
+   "exemplos": [
+    "Fogão 5 bocas Consul mesa de vidro preto - CFS5VBE, Bivolt",
+    "Fogão 5 Bocas Com Mesa De Vidro Milão Glass 300001768 Atlas ",
+    "Cooktop Fogão A Gás 73x46cm 5 Bocas Vidro Bivolt - Consul, P",
+    "Fogão 4 Bocas Decorato Vetro Com Mesa De Vidro Preto Fosco B"
+   ]
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 17,
-   "combinam": 6,
+   "hits": 14,
+   "combinam": 4,
    "ofertas": 4
   }
  },
