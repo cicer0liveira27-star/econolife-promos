@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-14T05:00:23Z",
+ "quando": "2026-12-14T05:15:17Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 46,
- "ofertas": 25,
- "fotos": 25,
+ "buscas": 54,
+ "paginas": 49,
+ "ofertas": 26,
+ "fotos": 26,
  "alertas": 0,
  "semResultado": [
   "tv",
-  "ventilador"
+  "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
@@ -17,19 +17,9 @@
    "motivo": "produto do link não encontrado"
   },
   {
-   "produto": "ventilador",
+   "produto": "forno-de-embutir-eletrico",
    "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "/fogao/fogao-de-piso-dako-magister-style-4-bocas-acendimento",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "aquecedor-de-agua-a-gas",
-   "onde": "/aquecedor-agua/aquecedor-de-agua-eletrico-versatil-lorenzet",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -37,7 +27,7 @@
    "modelos": 3,
    "modelosAchados": 2,
    "ofertas": 10,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   },
   "microondas": {
    "modelos": 1,
@@ -50,25 +40,24 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 31,
-   "combinam": 1,
-   "ofertas": 4
+   "hits": 36,
+   "combinam": 3,
+   "ofertas": 11
   },
   "lava-loucas": {
-   "hits": 36,
+   "hits": 35,
    "combinam": 16,
    "ofertas": 23
   },
   "bi-cama-solteiro": {
-   "hits": 24,
-   "combinam": 24,
-   "ofertas": 19
+   "hits": 25,
+   "combinam": 25,
+   "ofertas": 18
   },
   "fogao-4-bocas": {
-   "hits": 30,
+   "hits": 36,
    "combinam": 5,
-   "ofertas": 9,
-   "barradasNaTrava": 1
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
