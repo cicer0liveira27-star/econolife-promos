@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-14T09:30:19Z",
+ "quando": "2026-12-14T09:45:15Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 48,
+ "paginas": 52,
  "ofertas": 29,
  "fotos": 29,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -49,18 +49,13 @@
    "ofertas": 18
   },
   "fogao-4-bocas": {
-   "hits": 10,
-   "combinam": 0,
-   "exemplos": [
-    "Fogão 5 bocas Consul mesa de vidro preto - CFS5VBE, Bivolt",
-    "Fogão 5 Bocas Com Mesa De Vidro Milão Glass 300001768 Atlas ",
-    "Cooktop Fogão A Gás 73x46cm 5 Bocas Vidro Bivolt - Consul, P",
-    "Fogão 4 Bocas Decorato Vetro Com Mesa De Vidro Preto Fosco B"
-   ]
+   "hits": 35,
+   "combinam": 5,
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 14,
-   "combinam": 4,
+   "hits": 17,
+   "combinam": 6,
    "ofertas": 4
   }
  },
