@@ -1,24 +1,18 @@
 {
- "quando": "2026-12-14T08:15:16Z",
+ "quando": "2026-12-14T08:30:26Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 50,
- "ofertas": 26,
- "fotos": 26,
+ "paginas": 52,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
-  "tv",
-  "ventilador"
+  "tv"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "ventilador",
-   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -61,8 +55,8 @@
    "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 12,
-   "combinam": 5,
+   "hits": 17,
+   "combinam": 6,
    "ofertas": 4
   }
  },
