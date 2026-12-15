@@ -1,40 +1,19 @@
 {
- "quando": "2026-12-15T16:00:26Z",
+ "quando": "2026-12-15T16:15:16Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 44,
- "paginas": 47,
- "ofertas": 25,
- "fotos": 25,
+ "buscas": 51,
+ "paginas": 54,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
-  "tv",
-  "forno-de-embutir-eletrico"
+  "tv"
  ],
  "falhas": [
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-ino",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "forno-de-embutir-eletrico",
-   "onde": "amazon.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
