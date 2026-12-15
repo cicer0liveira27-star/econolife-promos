@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T19:00:28Z",
+ "atualizadoEm": "2026-12-15T19:15:26Z",
  "status": {
   "resumo": "28 ofertas de lojas confiáveis via Buscapé e Zoom",
   "produtosVerificados": 10,
@@ -18,7 +18,7 @@
      "imagem": "https://image.zst.com.br/E27683F2C31D9E7B5F22C71DC10BF551_235_235.jpg",
      "observacao": "ou 12x de R$ 233,25",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
     },
     {
@@ -31,21 +31,8 @@
      "imagem": "https://image.zst.com.br/17F50FBA99E696543979B69016057BF9_235_235.jpg",
      "observacao": "ou 8x de R$ 362,37",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
-    },
-    {
-     "loja": "Magazine Luiza",
-     "vendedor": null,
-     "titulo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S, Inox, ",
-     "preco": 2999.0,
-     "url": "https://www.buscape.com.br/lead?oid=1559544496&channel=1",
-     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-litros-inox",
-     "imagem": "https://image.zst.com.br/661444A1D21A0678313CB02AD6D900E9_235_235.jpg",
-     "observacao": "ou 10x de R$ 315,68",
-     "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
-     "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
     },
     {
      "loja": "Fast Shop",
@@ -57,8 +44,34 @@
      "imagem": "https://image.zst.com.br/67940048FB1F3E19463E3CBE4B1C6B40_235_235.jpg",
      "observacao": "ou 8x de R$ 374,87",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Geladeira Electrolux Frost Free 431L Efficient AutoSense Duplex Inox Look (TF70S) 220V"
+    },
+    {
+     "loja": "Magazine Luiza",
+     "vendedor": null,
+     "titulo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S, Inox, ",
+     "preco": 2999.0,
+     "url": "https://www.zoom.com.br/lead?oid=1559544496&channel=1",
+     "pagina": "https://www.zoom.com.br/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-litros-inox",
+     "imagem": "https://image.zst.com.br/661444A1D21A0678313CB02AD6D900E9_235_235.jpg",
+     "observacao": "ou 10x de R$ 315,68",
+     "verificado": true,
+     "encontradoEm": "2026-12-15T19:15:26Z",
+     "modelo": "Geladeira/Refrigerador Electrolux Frost Free Duplex 400L IF44S"
+    },
+    {
+     "loja": "Amazon",
+     "vendedor": null,
+     "titulo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)",
+     "preco": 3649.0,
+     "url": "https://www.buscape.com.br/lead?oid=1286278095&channel=1",
+     "pagina": "https://www.buscape.com.br/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-litros-cor-inox",
+     "imagem": "https://image.zst.com.br/C7D2F98519AEF7FFA99F72B30986AF99_235_235.jpg",
+     "observacao": "",
+     "verificado": true,
+     "encontradoEm": "2026-12-15T19:15:26Z",
+     "modelo": "Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)"
     }
    ],
    "historico": [
@@ -268,7 +281,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "lava-loucas": {
    "ofertas": [
@@ -277,60 +290,60 @@
      "vendedor": null,
      "titulo": "Lava-louças de Bancada 8 Serviços Brastemp BLF08BS Cinza",
      "preco": 1786.18,
-     "url": "https://www.buscape.com.br/lead?oid=1468184025&channel=1",
-     "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
+     "url": "https://www.zoom.com.br/lead?oid=1468184025&channel=1",
+     "pagina": "https://www.zoom.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
      "imagem": "https://image.zst.com.br/C1CA835E553716A6BF8C11A7A9CF0C57_235_235.jpg",
      "observacao": "ou 8x de R$ 248,08",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Amazon",
      "vendedor": null,
      "titulo": "Brastemp Lava-Louças de Piso BLF08BS Cinza 60x56x66 cm 8 Serviços com Função Acquaspray e Painel Intuitivo 67 dBA (volta",
      "preco": 1794.18,
-     "url": "https://www.buscape.com.br/lead?oid=1033139912&channel=1",
-     "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
+     "url": "https://www.zoom.com.br/lead?oid=1033139912&channel=1",
+     "pagina": "https://www.zoom.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
      "imagem": "https://image.zst.com.br/AC5F77A6FD5640BF3BB66C5A968A7475_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
      "titulo": "Lava Louças 8 Serviços Brastemp BLF08BS, Cinza, 220V",
      "preco": 1799.91,
-     "url": "https://www.buscape.com.br/lead?oid=1447919979&channel=1",
-     "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
+     "url": "https://www.zoom.com.br/lead?oid=1447919979&channel=1",
+     "pagina": "https://www.zoom.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bs",
      "imagem": "https://image.zst.com.br/166178F17CE024B524C51068F032DAF9_235_235.jpg",
      "observacao": "ou 10x de R$ 199,99",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Webcontinental",
      "vendedor": null,
      "titulo": "Lava-Louça de Bancada Electrolux LS08E 8 Serviços Inox com Programa Lava e Seca 50 110V",
      "preco": 1849.0,
-     "url": "https://www.buscape.com.br/lead?oid=1487764998&channel=1",
-     "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-inox",
+     "url": "https://www.zoom.com.br/lead?oid=1487764998&channel=1",
+     "pagina": "https://www.zoom.com.br/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-inox",
      "imagem": "https://image.zst.com.br/3298D3208A4FDD6F3293C1127338B0AD_235_235.jpg",
      "observacao": "ou 8x de R$ 231,12",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Fast Shop",
      "vendedor": null,
      "titulo": "Lava-Louça Electrolux 8 Serviços Inox com Programa Lava & Seca 50 min (LS08E)",
      "preco": 1849.0,
-     "url": "https://www.buscape.com.br/lead?oid=1543948987&channel=1",
-     "pagina": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-inox",
+     "url": "https://www.zoom.com.br/lead?oid=1543948987&channel=1",
+     "pagina": "https://www.zoom.com.br/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-inox",
      "imagem": "https://image.zst.com.br/7FF8492619113FDC0CA977AFB913049C_235_235.jpg",
      "observacao": "ou 8x de R$ 231,12",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     }
    ],
    "historico": [
@@ -540,7 +553,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "lavadora": {
    "ofertas": [
@@ -549,36 +562,36 @@
      "vendedor": null,
      "titulo": "Lava e Seca Samsung WD11M com Digital Inverter WD11M4473PX Inox Look 1",
      "preco": 3440.07,
-     "url": "https://www.buscape.com.br/lead?oid=1562644297&channel=1",
-     "pagina": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-wd11m4473px",
+     "url": "https://www.zoom.com.br/lead?oid=1562644297&channel=1",
+     "pagina": "https://www.zoom.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-wd11m4473px",
      "imagem": "https://image.zst.com.br/C5E29453D75C8C9D7F5A0FB2526CDB62_235_235.jpg",
      "observacao": "ou 10x de R$ 369,90",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Amazon",
      "vendedor": null,
      "titulo": "Lava e Seca Samsung WD11A com Ecobubble WD11A4453BX Inox Look 11/7kg 127V",
      "preco": 3874.09,
-     "url": "https://www.buscape.com.br/lead?oid=847395678&channel=1",
-     "pagina": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-inox",
+     "url": "https://www.zoom.com.br/lead?oid=847395678&channel=1",
+     "pagina": "https://www.zoom.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-inox",
      "imagem": "https://image.zst.com.br/7B2220B60FDA5701475D1776ED9613C1_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Fast Shop",
      "vendedor": null,
      "titulo": "LAVA E SECA SAMSUNG 11KG COM ECOBUBBLE EM AÇO INOX BRANCO 127V WD11A4453BW/AZ",
      "preco": 4819.43,
-     "url": "https://www.buscape.com.br/lead?oid=1560178528&channel=1",
-     "pagina": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-inox",
+     "url": "https://www.zoom.com.br/lead?oid=1560178528&channel=1",
+     "pagina": "https://www.zoom.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-inox",
      "imagem": "https://image.zst.com.br/09FAFBDB341F0BD632E27E6127554A90_235_235.jpg",
      "observacao": "ou 8x de R$ 692,44",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     }
    ],
    "historico": [
@@ -788,7 +801,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "microondas": {
    "ofertas": [
@@ -797,12 +810,12 @@
      "vendedor": null,
      "titulo": "Micro-Ondas Electrolux Prata com Painel Integrado 31L (MI41S), Cinza, ",
      "preco": 657.36,
-     "url": "https://www.buscape.com.br/lead?oid=1562034144&channel=1",
-     "pagina": "https://www.buscape.com.br/microondas/microondas-electrolux-31-litros-mi41s",
+     "url": "https://www.zoom.com.br/lead?oid=1562034144&channel=1",
+     "pagina": "https://www.zoom.com.br/microondas/microondas-electrolux-31-litros-mi41s",
      "imagem": "https://i.zst.com.br/thumbs/51/indsp.gif",
      "observacao": "ou 6x de R$ 121,73",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -810,12 +823,12 @@
      "vendedor": null,
      "titulo": "Micro-Ondas Electrolux Prata com Painel Integrado 31L (MI41S)",
      "preco": 669.0,
-     "url": "https://www.buscape.com.br/lead?oid=1543942719&channel=1",
-     "pagina": "https://www.buscape.com.br/microondas/microondas-electrolux-31-litros-mi41s",
+     "url": "https://www.zoom.com.br/lead?oid=1543942719&channel=1",
+     "pagina": "https://www.zoom.com.br/microondas/microondas-electrolux-31-litros-mi41s",
      "imagem": "https://i.zst.com.br/thumbs/49/2a/38/-1748774156.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -823,12 +836,12 @@
      "vendedor": null,
      "titulo": "Micro-ondas de Bancada Electrolux MI41S 31L 1500W Inox com Painel Integrado",
      "preco": 708.83,
-     "url": "https://www.buscape.com.br/lead?oid=1470617211&channel=1",
-     "pagina": "https://www.buscape.com.br/microondas/microondas-electrolux-31-litros-mi41s",
+     "url": "https://www.zoom.com.br/lead?oid=1470617211&channel=1",
+     "pagina": "https://www.zoom.com.br/microondas/microondas-electrolux-31-litros-mi41s",
      "imagem": "https://image.zst.com.br/28BFA9C1B39B673E5F4DDC5A828C23EF_235_235.jpg",
      "observacao": "ou 8x de R$ 91,34",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     },
     {
@@ -836,12 +849,12 @@
      "vendedor": null,
      "titulo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S)",
      "preco": 749.0,
-     "url": "https://www.buscape.com.br/lead?oid=294567180&channel=1",
-     "pagina": "https://www.buscape.com.br/microondas/microondas-electrolux-31-litros-mi41s",
+     "url": "https://www.zoom.com.br/lead?oid=294567180&channel=1",
+     "pagina": "https://www.zoom.com.br/microondas/microondas-electrolux-31-litros-mi41s",
      "imagem": "https://image.zst.com.br/BA6B2639BDFD6D1174D690B15EBED6A8_235_235.jpg",
      "observacao": "ou 13x de R$ 57,61",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "Micro-ondas Electrolux 31L cor Inox Espelhado com Painel Integrado e Função Tira Odor (MI41S) - 220V"
     }
    ],
@@ -1052,7 +1065,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "tv": {
    "ofertas": [
@@ -1123,7 +1136,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "ventilador": {
    "ofertas": [
@@ -1137,7 +1150,7 @@
      "imagem": "https://image.zst.com.br/6DC9A3E977C4290F3A958AEED51A441B_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
     },
     {
@@ -1150,7 +1163,7 @@
      "imagem": "https://image.zst.com.br/19AF806CE7991C409A79FBCC9C575622_235_235.jpg",
      "observacao": "ou 2x de R$ 63,11",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z",
+     "encontradoEm": "2026-12-15T19:15:26Z",
      "modelo": "https://www.amazon.com.br/Ventilador-Brit%C3%A2nia-BVT301-Tecnologia-Force/dp/B0CHC9NDN2/ref=asc_df_B0CHC9NDN2?mcid=d4505aebf0603d56bf22c4eee671574a&tag=googleshopp00-20&linkCode=df0&hvadid=710048990096&hvpos=&hvnetw=g&hvrand=6706783442840537618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9215362&hvtargid=pla-2438870345432&psc=1&hvocijid=6706783442840537618-B0CHC9NDN2-&hvexpln=0&language=pt_BR"
     }
    ],
@@ -1361,7 +1374,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "forno-de-embutir-eletrico": {
    "ofertas": [
@@ -1586,7 +1599,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "bi-cama-solteiro": {
    "ofertas": [
@@ -1595,24 +1608,24 @@
      "vendedor": null,
      "titulo": "Cama Auxiliar Solteiro 188,6x93x23,5 Cm Luna",
      "preco": 189.98,
-     "url": "https://www.zoom.com.br/lead?oid=1469234008&channel=1",
-     "pagina": "https://www.zoom.com.br/cama/cama-auxiliar-solteiro-188-6x93x23-5-cm-luna",
+     "url": "https://www.buscape.com.br/lead?oid=1469234008&channel=1",
+     "pagina": "https://www.buscape.com.br/cama/cama-auxiliar-solteiro-188-6x93x23-5-cm-luna",
      "imagem": "https://image.zst.com.br/08AA83274E9234B03D6DF219DBBC07F2_235_235.jpg",
      "observacao": "ou 4x de R$ 59,37",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
      "titulo": "Cama Auxiliar Solteiro 188,6x93x23,5 cm Luna Marrom/Cinamomo - Conquis",
      "preco": 224.98,
-     "url": "https://www.zoom.com.br/lead?oid=1386938771&channel=1",
-     "pagina": "https://www.zoom.com.br/cama/cama-auxiliar-solteiro-188-6x93x23-5-cm-luna",
+     "url": "https://www.buscape.com.br/lead?oid=1386938771&channel=1",
+     "pagina": "https://www.buscape.com.br/cama/cama-auxiliar-solteiro-188-6x93x23-5-cm-luna",
      "imagem": "https://image.zst.com.br/D2A354214AAB97936E6C52D20E4F6518_235_235.jpg",
      "observacao": "ou 3x de R$ 83,33",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Amazon",
@@ -1624,7 +1637,7 @@
      "imagem": "https://image.zst.com.br/1964701D533B2D9393AC76B64DBD16EE_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Webcontinental",
@@ -1636,7 +1649,7 @@
      "imagem": "https://image.zst.com.br/3F0D6B9FFD42F903FD2F77951F9A6BF3_235_235.jpg",
      "observacao": "ou 3x de R$ 101,80",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     }
    ],
    "historico": [
@@ -1771,7 +1784,7 @@
      "loja": "Americanas"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "fogao-4-bocas": {
    "ofertas": [
@@ -1780,36 +1793,36 @@
      "vendedor": null,
      "titulo": "Fogão de Piso 4 Bocas a Gás Dako Novo Supreme Mesa Inox Acendimento Automático Branco Bivolt",
      "preco": 896.26,
-     "url": "https://www.buscape.com.br/lead?oid=1532540538&channel=1",
-     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
+     "url": "https://www.zoom.com.br/lead?oid=1532540538&channel=1",
+     "pagina": "https://www.zoom.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
      "imagem": "https://image.zst.com.br/E55DB3E73046B6D3B7D772331EF89A97_235_235.jpg",
      "observacao": "ou 8x de R$ 115,72",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Magazine Luiza",
      "vendedor": null,
      "titulo": "Fogão 4 Bocas a Gás Dako Supreme com Mesa de Inox e Forno 60L Branco B",
      "preco": 993.52,
-     "url": "https://www.buscape.com.br/lead?oid=1562008206&channel=1",
-     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
+     "url": "https://www.zoom.com.br/lead?oid=1562008206&channel=1",
+     "pagina": "https://www.zoom.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
      "imagem": "https://image.zst.com.br/1E79FF7C85E05EE2C2F26A301105504E_235_235.jpg",
      "observacao": "ou 9x de R$ 125,44",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Amazon",
      "vendedor": null,
      "titulo": "Fogão 4 Bocas Branco com Mesa Inox Dako Novo Supreme Bivolt",
      "preco": 1039.72,
-     "url": "https://www.buscape.com.br/lead?oid=1480547645&channel=1",
-     "pagina": "https://www.buscape.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
+     "url": "https://www.zoom.com.br/lead?oid=1480547645&channel=1",
+     "pagina": "https://www.zoom.com.br/fogao/fogao-de-piso-dako-supreme-4-bocas-acendimento-automatico",
      "imagem": "https://image.zst.com.br/3B8556B0D1C0BF1707D824D7AA8A46A4_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     }
    ],
    "historico": [
@@ -1909,7 +1922,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   },
   "aquecedor-de-agua-a-gas": {
    "ofertas": [
@@ -1923,7 +1936,7 @@
      "imagem": "https://image.zst.com.br/16C26BE0829754189F46375037022C65_235_235.jpg",
      "observacao": "",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     },
     {
      "loja": "Magazine Luiza",
@@ -1935,7 +1948,7 @@
      "imagem": "https://image.zst.com.br/8D14248FA27CE070A0925E990505A042_235_235.jpg",
      "observacao": "ou 5x de R$ 74,66",
      "verificado": true,
-     "encontradoEm": "2026-12-15T19:00:28Z"
+     "encontradoEm": "2026-12-15T19:15:26Z"
     }
    ],
    "historico": [
@@ -2020,7 +2033,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-15T19:00:28Z"
+   "ultimaBusca": "2026-12-15T19:15:26Z"
   }
  },
  "alertas": [
