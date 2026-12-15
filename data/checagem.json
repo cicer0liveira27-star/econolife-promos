@@ -1,19 +1,34 @@
 {
- "quando": "2026-12-15T15:37:59Z",
+ "quando": "2026-12-15T15:45:16Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 54,
- "ofertas": 27,
- "fotos": 27,
+ "buscas": 48,
+ "paginas": 48,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
   "tv"
  ],
  "falhas": [
   {
+   "produto": "geladeira",
+   "onde": "/geladeira/geladeira-electrolux-it70s-frost-free-duplex-480-",
+   "motivo": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "fogao-4-bocas",
+   "onde": "https://www.zoom.com.br",
+   "motivo": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+   "produto": "aquecedor-de-agua-a-gas",
+   "onde": "/aquecedor-agua/aquecedor-de-agua-eletrico-versatil-lorenzet",
+   "motivo": "<urlopen error [Errno 104] Connection reset by peer>"
   }
  ],
  "debug": {
@@ -51,12 +66,12 @@
   "fogao-4-bocas": {
    "hits": 37,
    "combinam": 6,
-   "ofertas": 15
+   "ofertas": 11
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
    "combinam": 6,
-   "ofertas": 4
+   "ofertas": 3
   }
  },
  "pc": {
