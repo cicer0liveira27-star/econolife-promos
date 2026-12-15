@@ -1,55 +1,19 @@
 {
- "quando": "2026-12-15T19:15:26Z",
+ "quando": "2026-12-15T19:30:20Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 36,
- "paginas": 38,
- "ofertas": 28,
- "fotos": 28,
+ "buscas": 51,
+ "paginas": 54,
+ "ofertas": 27,
+ "fotos": 27,
  "alertas": 0,
  "semResultado": [
-  "tv",
-  "forno-de-embutir-eletrico"
+  "tv"
  ],
  "falhas": [
-  {
-   "produto": "geladeira",
-   "onde": "/geladeira/geladeira-electrolux-if44s-frost-free-duplex-400-",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "microondas",
-   "onde": "/microondas/microondas-electrolux-31-litros-mi41s",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
-  {
-   "produto": "forno-de-embutir-eletrico",
-   "onde": "amazon.com.br",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "/cama/cama-solteiro-cm8006-tecnomobili",
-   "motivo": "HTTP Error 504: Gateway Timeout"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
@@ -57,7 +21,7 @@
    "modelos": 3,
    "modelosAchados": 3,
    "ofertas": 13,
-   "barradasNaTrava": 1
+   "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
