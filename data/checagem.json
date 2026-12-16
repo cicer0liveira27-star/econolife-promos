@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-16T23:15:16Z",
+ "quando": "2026-12-16T23:30:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
@@ -16,8 +16,8 @@
    "motivo": "produto do link não encontrado"
   },
   {
-   "produto": "lavadora",
-   "onde": "/lavadora-roupas/lava-e-seca-samsung-13kg-eco-bubble-smart-a",
+   "produto": "microondas",
+   "onde": "/microondas/microondas-electrolux-31-litros-mi41s",
    "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
@@ -31,7 +31,7 @@
   "microondas": {
    "modelos": 1,
    "modelosAchados": 1,
-   "ofertas": 5
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -39,9 +39,9 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 40,
+   "hits": 39,
    "combinam": 5,
-   "ofertas": 8
+   "ofertas": 13
   },
   "lava-loucas": {
    "hits": 37,
@@ -51,13 +51,12 @@
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 18
+   "ofertas": 16
   },
   "fogao-4-bocas": {
    "hits": 38,
    "combinam": 5,
-   "ofertas": 12,
-   "barradasNaTrava": 2
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
