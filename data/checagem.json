@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-16T22:45:16Z",
+ "quando": "2026-12-16T23:00:24Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 54,
  "ofertas": 28,
  "fotos": 28,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -14,11 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "/cama/cama-auxiliar-solteiro-188-6x93x23-5-cm-luna",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -51,13 +46,13 @@
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 19
+   "ofertas": 18
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 6,
-   "ofertas": 16,
-   "barradasNaTrava": 4
+   "hits": 38,
+   "combinam": 5,
+   "ofertas": 12,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
