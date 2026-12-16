@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-16T14:00:27Z",
+ "quando": "2026-12-16T14:15:16Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 52,
+ "paginas": 54,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,16 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-ino",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ll08s-inox",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -54,15 +44,14 @@
    "ofertas": 23
   },
   "bi-cama-solteiro": {
-   "hits": 22,
-   "combinam": 22,
-   "ofertas": 19
+   "hits": 24,
+   "combinam": 24,
+   "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 36,
+   "hits": 37,
    "combinam": 6,
-   "ofertas": 16,
-   "barradasNaTrava": 1
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
