@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-16T13:45:25Z",
+ "quando": "2026-12-16T14:00:27Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
+ "paginas": 52,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,6 +14,16 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "lava-loucas",
+   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-ino",
+   "motivo": "HTTP Error 500: Internal Server Error"
+  },
+  {
+   "produto": "lava-loucas",
+   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ll08s-inox",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
