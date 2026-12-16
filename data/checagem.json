@@ -1,18 +1,31 @@
 {
- "quando": "2026-12-16T19:15:18Z",
+ "quando": "2026-12-16T19:30:21Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 54,
- "ofertas": 28,
- "fotos": 28,
- "alertas": 1,
+ "buscas": 52,
+ "paginas": 30,
+ "ofertas": 20,
+ "fotos": 20,
+ "alertas": 0,
  "semResultado": [
-  "tv"
+  "microondas",
+  "tv",
+  "ventilador",
+  "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
+   "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "ventilador",
+   "onde": "amazon.com.br",
+   "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "forno-de-embutir-eletrico",
+   "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
   }
  ],
@@ -25,8 +38,8 @@
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 1,
-   "ofertas": 6
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -34,25 +47,25 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 40,
-   "combinam": 5,
-   "ofertas": 14
+   "hits": 20,
+   "combinam": 1,
+   "ofertas": 2
   },
   "lava-loucas": {
-   "hits": 36,
-   "combinam": 16,
-   "ofertas": 22
+   "hits": 0,
+   "combinam": 0,
+   "exemplos": []
   },
   "bi-cama-solteiro": {
-   "hits": 22,
-   "combinam": 22,
-   "ofertas": 19
+   "hits": 0,
+   "combinam": 0,
+   "exemplos": []
   },
   "fogao-4-bocas": {
    "hits": 37,
-   "combinam": 7,
+   "combinam": 6,
    "ofertas": 16,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 1
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
