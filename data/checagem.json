@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-16T23:30:22Z",
+ "quando": "2026-12-16T23:45:20Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 54,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,11 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "microondas",
-   "onde": "/microondas/microondas-electrolux-31-litros-mi41s",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -31,7 +26,7 @@
   "microondas": {
    "modelos": 1,
    "modelosAchados": 1,
-   "ofertas": 0
+   "ofertas": 5
   },
   "tv": {
    "hits": 0,
