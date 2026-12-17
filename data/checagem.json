@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T02:30:19Z",
+ "quando": "2026-12-17T02:45:15Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 54,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,18 +14,13 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "/cama/cama-solteiro-sem-colchao-barcelona-tebarrot",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 14,
+   "ofertas": 13,
    "barradasNaTrava": 2
   },
   "microondas": {
@@ -39,7 +34,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 40,
+   "hits": 39,
    "combinam": 5,
    "ofertas": 13
   },
@@ -54,13 +49,13 @@
    "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 37,
+   "hits": 38,
    "combinam": 5,
    "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
-   "hits": 17,
-   "combinam": 6,
+   "hits": 18,
+   "combinam": 7,
    "ofertas": 4
   }
  },
