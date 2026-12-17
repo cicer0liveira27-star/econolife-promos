@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T02:15:17Z",
+ "quando": "2026-12-17T02:30:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 51,
+ "paginas": 53,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -16,16 +16,6 @@
    "motivo": "produto do link não encontrado"
   },
   {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-ino",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-piso-midea-dwa14s1-6-programas",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
    "produto": "bi-cama-solteiro",
    "onde": "/cama/cama-solteiro-sem-colchao-barcelona-tebarrot",
    "motivo": "HTTP Error 500: Internal Server Error"
@@ -35,7 +25,7 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 13,
+   "ofertas": 14,
    "barradasNaTrava": 2
   },
   "microondas": {
