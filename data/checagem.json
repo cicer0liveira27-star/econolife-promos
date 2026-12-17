@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T02:00:24Z",
+ "quando": "2026-12-17T02:15:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 53,
+ "paginas": 51,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -16,8 +16,18 @@
    "motivo": "produto do link não encontrado"
   },
   {
+   "produto": "lava-loucas",
+   "onde": "/lava-loucas/lava-loucas-8-servicos-electrolux-ls08e-cor-ino",
+   "motivo": "HTTP Error 500: Internal Server Error"
+  },
+  {
+   "produto": "lava-loucas",
+   "onde": "/lava-loucas/lava-loucas-piso-midea-dwa14s1-6-programas",
+   "motivo": "HTTP Error 500: Internal Server Error"
+  },
+  {
    "produto": "bi-cama-solteiro",
-   "onde": "/cama/cama-solteiro-athenas-lopas",
+   "onde": "/cama/cama-solteiro-sem-colchao-barcelona-tebarrot",
    "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
@@ -39,7 +49,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
+   "hits": 40,
    "combinam": 5,
    "ofertas": 13
   },
@@ -51,13 +61,12 @@
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 17
+   "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 38,
-   "combinam": 7,
-   "ofertas": 16,
-   "barradasNaTrava": 4
+   "hits": 37,
+   "combinam": 5,
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
