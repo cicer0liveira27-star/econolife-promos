@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T17:30:19Z",
+ "quando": "2026-12-17T17:45:17Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 54,
+ "buscas": 50,
+ "paginas": 50,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "lavadora",
+   "onde": "https://www.zoom.com.br",
+   "motivo": "<urlopen error [Errno -5] No address associated with hostname>"
   }
  ],
  "debug": {
@@ -41,7 +46,7 @@
   "lava-loucas": {
    "hits": 37,
    "combinam": 17,
-   "ofertas": 22
+   "ofertas": 23
   },
   "bi-cama-solteiro": {
    "hits": 23,
@@ -49,9 +54,10 @@
    "ofertas": 13
   },
   "fogao-4-bocas": {
-   "hits": 37,
-   "combinam": 5,
-   "ofertas": 12
+   "hits": 36,
+   "combinam": 6,
+   "ofertas": 16,
+   "barradasNaTrava": 4
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
