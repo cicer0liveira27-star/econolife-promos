@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-17T00:14:27Z",
+ "quando": "2026-12-17T00:30:23Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
+ "paginas": 53,
  "ofertas": 28,
  "fotos": 28,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv"
  ],
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "lavadora",
+   "onde": "/lavadora-roupas/lava-e-seca-samsung-11kg-wd11m4473px",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -34,25 +39,25 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
+   "hits": 40,
    "combinam": 5,
    "ofertas": 13
   },
   "lava-loucas": {
    "hits": 37,
    "combinam": 16,
-   "ofertas": 21
+   "ofertas": 22
   },
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 17
+   "ofertas": 16
   },
   "fogao-4-bocas": {
    "hits": 37,
-   "combinam": 5,
-   "ofertas": 12,
-   "barradasNaTrava": 2
+   "combinam": 6,
+   "ofertas": 16,
+   "barradasNaTrava": 4
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
