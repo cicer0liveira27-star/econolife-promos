@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T04:15:16Z",
+ "quando": "2026-12-17T04:30:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
+ "paginas": 53,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "fogao-4-bocas",
+   "onde": "/fogao/fogao-de-piso-dako-magister-style-4-bocas-acendimento",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -44,14 +49,15 @@
    "ofertas": 22
   },
   "bi-cama-solteiro": {
-   "hits": 23,
-   "combinam": 23,
+   "hits": 24,
+   "combinam": 24,
    "ofertas": 16
   },
   "fogao-4-bocas": {
    "hits": 38,
-   "combinam": 5,
-   "ofertas": 12
+   "combinam": 7,
+   "ofertas": 13,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
