@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-17T01:15:21Z",
+ "quando": "2026-12-17T01:30:20Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
- "ofertas": 28,
- "fotos": 28,
+ "paginas": 53,
+ "ofertas": 27,
+ "fotos": 27,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "ventilador",
+   "onde": "amazon.com.br",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -34,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 40,
+   "hits": 39,
    "combinam": 5,
    "ofertas": 13
   },
@@ -46,7 +51,7 @@
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 18
+   "ofertas": 14
   },
   "fogao-4-bocas": {
    "hits": 37,
