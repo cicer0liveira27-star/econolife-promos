@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-17T06:30:39Z",
+ "quando": "2026-12-17T06:45:17Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
@@ -16,8 +16,8 @@
    "motivo": "produto do link não encontrado"
   },
   {
-   "produto": "aquecedor-de-agua-a-gas",
-   "onde": "/aquecedor-agua/aquecedor-eletrico-de-agua-versatil-lorenzet",
+   "produto": "lavadora",
+   "onde": "/lavadora-roupas/lava-e-seca-samsung-13kg-wd13t-smart",
    "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
@@ -41,7 +41,7 @@
   "lavadora": {
    "hits": 39,
    "combinam": 5,
-   "ofertas": 13
+   "ofertas": 12
   },
   "lava-loucas": {
    "hits": 37,
@@ -61,7 +61,7 @@
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
    "combinam": 7,
-   "ofertas": 3
+   "ofertas": 4
   }
  },
  "pc": {
