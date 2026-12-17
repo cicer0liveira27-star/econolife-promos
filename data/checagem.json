@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T03:30:18Z",
+ "quando": "2026-12-17T03:45:14Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
+ "paginas": 53,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "aquecedor-de-agua-a-gas",
+   "onde": "/aquecedor-agua/aquecedor-a-gas-lorenzetti-lz-750bp-glp",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -57,7 +62,7 @@
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
    "combinam": 7,
-   "ofertas": 4
+   "ofertas": 3
   }
  },
  "pc": {
