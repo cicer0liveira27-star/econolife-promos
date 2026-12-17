@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-17T06:15:15Z",
+ "quando": "2026-12-17T06:30:39Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
+ "paginas": 53,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -14,6 +14,11 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "aquecedor-de-agua-a-gas",
+   "onde": "/aquecedor-agua/aquecedor-eletrico-de-agua-versatil-lorenzet",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -34,7 +39,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 40,
+   "hits": 39,
    "combinam": 5,
    "ofertas": 13
   },
@@ -44,19 +49,19 @@
    "ofertas": 22
   },
   "bi-cama-solteiro": {
-   "hits": 22,
-   "combinam": 22,
-   "ofertas": 18
+   "hits": 23,
+   "combinam": 23,
+   "ofertas": 14
   },
   "fogao-4-bocas": {
-   "hits": 37,
+   "hits": 38,
    "combinam": 5,
    "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
    "combinam": 7,
-   "ofertas": 4
+   "ofertas": 3
   }
  },
  "pc": {
