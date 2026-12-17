@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-17T07:00:28Z",
+ "quando": "2026-12-17T07:15:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 52,
+ "paginas": 54,
  "ofertas": 29,
  "fotos": 29,
  "alertas": 0,
@@ -14,16 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "/lava-loucas/lava-loucas-piso-midea-dwa14s1-6-programas",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "aquecedor-de-agua-a-gas",
-   "onde": "/aquecedor-agua/aquecedor-de-agua-a-gas-lz-1600de-digital-lo",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -51,7 +41,7 @@
   "lava-loucas": {
    "hits": 37,
    "combinam": 16,
-   "ofertas": 16
+   "ofertas": 22
   },
   "bi-cama-solteiro": {
    "hits": 23,
@@ -66,7 +56,7 @@
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
    "combinam": 7,
-   "ofertas": 3
+   "ofertas": 4
   }
  },
  "pc": {
