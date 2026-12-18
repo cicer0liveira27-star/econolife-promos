@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-18T12:15:19Z",
+ "quando": "2026-12-18T12:30:24Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
@@ -44,15 +44,14 @@
    "ofertas": 22
   },
   "bi-cama-solteiro": {
-   "hits": 22,
-   "combinam": 22,
-   "ofertas": 18
+   "hits": 23,
+   "combinam": 23,
+   "ofertas": 19
   },
   "fogao-4-bocas": {
-   "hits": 37,
+   "hits": 38,
    "combinam": 6,
-   "ofertas": 17,
-   "barradasNaTrava": 4
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
