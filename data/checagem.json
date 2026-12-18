@@ -1,32 +1,41 @@
 {
- "quando": "2026-12-18T20:30:22Z",
+ "quando": "2026-12-18T20:45:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
- "ofertas": 29,
- "fotos": 29,
+ "paginas": 28,
+ "ofertas": 10,
+ "fotos": 10,
  "alertas": 0,
  "semResultado": [
-  "tv"
+  "geladeira",
+  "microondas",
+  "tv",
+  "lavadora",
+  "lava-loucas",
+  "ventilador"
  ],
  "falhas": [
   {
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "ventilador",
+   "onde": "amazon.com.br",
+   "motivo": "produto do link não encontrado"
   }
  ],
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 3,
-   "ofertas": 15,
-   "barradasNaTrava": 2
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "microondas": {
    "modelos": 1,
-   "modelosAchados": 1,
-   "ofertas": 5
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "tv": {
    "hits": 0,
@@ -34,19 +43,19 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
-   "combinam": 4,
-   "ofertas": 13
+   "hits": 0,
+   "combinam": 0,
+   "exemplos": []
   },
   "lava-loucas": {
-   "hits": 37,
-   "combinam": 17,
-   "ofertas": 21
+   "hits": 0,
+   "combinam": 0,
+   "exemplos": []
   },
   "bi-cama-solteiro": {
    "hits": 22,
    "combinam": 22,
-   "ofertas": 16
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 38,
