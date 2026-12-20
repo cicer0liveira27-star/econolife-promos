@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-20T18:15:19Z",
+ "quando": "2026-12-20T18:30:22Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 50,
- "paginas": 51,
+ "buscas": 51,
+ "paginas": 52,
  "ofertas": 28,
  "fotos": 28,
  "alertas": 0,
@@ -14,11 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "microondas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
