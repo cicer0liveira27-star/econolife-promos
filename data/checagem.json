@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-21T23:00:27Z",
+ "quando": "2026-12-21T23:15:19Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 52,
+ "paginas": 54,
  "ofertas": 27,
  "fotos": 27,
  "alertas": 0,
@@ -14,16 +14,6 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "microondas",
-   "onde": "/microondas/microondas-electrolux-31-litros-mi41s",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "/lavadora-roupas/lava-e-seca-samsung-11kg-wd11m4473px",
-   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
