@@ -1,13 +1,14 @@
 {
- "quando": "2026-12-21T07:22:44Z",
+ "quando": "2026-12-21T07:30:25Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 52,
- "ofertas": 28,
- "fotos": 28,
+ "ofertas": 27,
+ "fotos": 27,
  "alertas": 0,
  "semResultado": [
-  "tv"
+  "tv",
+  "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
@@ -34,7 +35,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 38,
+   "hits": 39,
    "combinam": 3,
    "ofertas": 11
   },
