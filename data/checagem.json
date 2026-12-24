@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-24T12:15:20Z",
+ "quando": "2026-12-24T12:30:25Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 47,
- "paginas": 47,
- "ofertas": 27,
- "fotos": 27,
+ "buscas": 51,
+ "paginas": 53,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
   "tv",
@@ -17,24 +17,9 @@
    "motivo": "produto do link não encontrado"
   },
   {
-   "produto": "ventilador",
-   "onde": "amazon.com.br",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
    "produto": "forno-de-embutir-eletrico",
    "onde": "amazon.com.br",
    "motivo": "produto do link não encontrado"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "/cama/cama-solteiro-montessori-branca-potente",
-   "motivo": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 504: Gateway Timeout"
   }
  ],
  "debug": {
