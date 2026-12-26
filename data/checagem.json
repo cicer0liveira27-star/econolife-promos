@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-26T09:15:20Z",
+ "quando": "2026-12-26T09:30:23Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
  "ofertas": 29,
  "fotos": 29,
- "alertas": 0,
+ "alertas": 1,
  "semResultado": [
   "tv",
   "forno-de-embutir-eletrico"
@@ -50,15 +50,15 @@
    "ofertas": 18
   },
   "bi-cama-solteiro": {
-   "hits": 22,
-   "combinam": 22,
-   "ofertas": 14
+   "hits": 23,
+   "combinam": 23,
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 38,
    "combinam": 7,
    "ofertas": 17,
-   "barradasNaTrava": 2
+   "barradasNaTrava": 4
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
