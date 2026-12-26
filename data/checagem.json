@@ -1,113 +1,71 @@
 {
- "quando": "2026-12-26T12:30:24Z",
+ "quando": "2026-12-26T12:45:19Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 0,
- "paginas": 2,
- "ofertas": 0,
- "fotos": 0,
+ "buscas": 51,
+ "paginas": 53,
+ "ofertas": 28,
+ "fotos": 28,
  "alertas": 0,
  "semResultado": [
-  "ventilador",
+  "tv",
   "forno-de-embutir-eletrico"
  ],
  "falhas": [
   {
-   "produto": "geladeira",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "geladeira",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
    "produto": "microondas",
    "onde": "buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "microondas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "microondas",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "tv",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "tv",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "lavadora",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "lava-loucas",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "ventilador",
-   "onde": "amazon.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
+   "motivo": "produto do link não encontrado"
   },
   {
    "produto": "forno-de-embutir-eletrico",
    "onde": "amazon.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "bi-cama-solteiro",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "fogao-4-bocas",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "aquecedor-de-agua-a-gas",
-   "onde": "https://www.buscape.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
-  },
-  {
-   "produto": "aquecedor-de-agua-a-gas",
-   "onde": "https://www.zoom.com.br",
-   "motivo": "HTTP Error 403: Forbidden"
+   "motivo": "produto do link não encontrado"
   }
  ],
- "debug": {},
+ "debug": {
+  "geladeira": {
+   "modelos": 3,
+   "modelosAchados": 3,
+   "ofertas": 15,
+   "barradasNaTrava": 2
+  },
+  "microondas": {
+   "modelos": 1,
+   "modelosAchados": 1,
+   "ofertas": 5
+  },
+  "tv": {
+   "hits": 0,
+   "combinam": 0,
+   "exemplos": []
+  },
+  "lavadora": {
+   "hits": 41,
+   "combinam": 5,
+   "ofertas": 14
+  },
+  "lava-loucas": {
+   "hits": 39,
+   "combinam": 18,
+   "ofertas": 18
+  },
+  "bi-cama-solteiro": {
+   "hits": 23,
+   "combinam": 23,
+   "ofertas": 15
+  },
+  "fogao-4-bocas": {
+   "hits": 38,
+   "combinam": 5,
+   "ofertas": 13,
+   "barradasNaTrava": 2
+  },
+  "aquecedor-de-agua-a-gas": {
+   "hits": 18,
+   "combinam": 7,
+   "ofertas": 4
+  }
+ },
  "pc": {
   "atualizadoEm": "2026-12-02T12:46:55Z",
   "usado": false
