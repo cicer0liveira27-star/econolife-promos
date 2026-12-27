@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T07:30:23Z",
+ "quando": "2026-12-27T07:45:29Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
@@ -26,8 +26,8 @@
   "geladeira": {
    "modelos": 3,
    "modelosAchados": 3,
-   "ofertas": 5,
-   "barradasNaTrava": 1
+   "ofertas": 14,
+   "barradasNaTrava": 2
   },
   "microondas": {
    "modelos": 1,
@@ -57,7 +57,8 @@
   "fogao-4-bocas": {
    "hits": 38,
    "combinam": 7,
-   "ofertas": 11
+   "ofertas": 17,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 17,
