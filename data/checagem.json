@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-29T14:45:21Z",
+ "quando": "2026-12-29T15:00:45Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
- "ofertas": 30,
- "fotos": 30,
+ "ofertas": 29,
+ "fotos": 29,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -25,7 +25,8 @@
   "microondas": {
    "modelos": 1,
    "modelosAchados": 1,
-   "ofertas": 6
+   "ofertas": 6,
+   "barradasNaTrava": 2
   },
   "tv": {
    "hits": 0,
@@ -43,15 +44,14 @@
    "ofertas": 18
   },
   "bi-cama-solteiro": {
-   "hits": 20,
-   "combinam": 20,
-   "ofertas": 15
+   "hits": 19,
+   "combinam": 19,
+   "ofertas": 14
   },
   "fogao-4-bocas": {
    "hits": 38,
-   "combinam": 6,
-   "ofertas": 16,
-   "barradasNaTrava": 4
+   "combinam": 5,
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
