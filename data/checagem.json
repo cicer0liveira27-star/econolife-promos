@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-29T07:42:53Z",
+ "quando": "2026-12-29T08:00:46Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 54,
- "ofertas": 28,
- "fotos": 28,
+ "ofertas": 30,
+ "fotos": 30,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -26,7 +26,7 @@
    "modelos": 1,
    "modelosAchados": 1,
    "ofertas": 6,
-   "barradasNaTrava": 4
+   "barradasNaTrava": 2
   },
   "tv": {
    "hits": 0,
@@ -34,7 +34,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 41,
+   "hits": 40,
    "combinam": 5,
    "ofertas": 14
   },
@@ -46,12 +46,13 @@
   "bi-cama-solteiro": {
    "hits": 22,
    "combinam": 22,
-   "ofertas": 14
+   "ofertas": 16
   },
   "fogao-4-bocas": {
-   "hits": 39,
+   "hits": 38,
    "combinam": 6,
-   "ofertas": 12
+   "ofertas": 16,
+   "barradasNaTrava": 2
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
