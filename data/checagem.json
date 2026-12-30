@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-30T19:00:28Z",
+ "quando": "2026-12-30T19:15:22Z",
  "fonte": "https://www.buscape.com.br",
- "buscas": 51,
- "paginas": 53,
+ "buscas": 48,
+ "paginas": 48,
  "ofertas": 29,
  "fotos": 29,
- "alertas": 0,
+ "alertas": 2,
  "semResultado": [
   "tv"
  ],
@@ -14,6 +14,16 @@
    "produto": "microondas",
    "onde": "buscape.com.br",
    "motivo": "produto do link não encontrado"
+  },
+  {
+   "produto": "fogao-4-bocas",
+   "onde": "https://www.buscape.com.br",
+   "motivo": "HTTP Error 504: Gateway Timeout"
+  },
+  {
+   "produto": "aquecedor-de-agua-a-gas",
+   "onde": "/aquecedor-agua/aquecedor-a-gas-lorenzetti-lz-750bp-glp",
+   "motivo": "HTTP Error 500: Internal Server Error"
   }
  ],
  "debug": {
@@ -45,13 +55,12 @@
   "bi-cama-solteiro": {
    "hits": 22,
    "combinam": 22,
-   "ofertas": 15
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 39,
-   "combinam": 6,
-   "ofertas": 16,
-   "barradasNaTrava": 4
+   "combinam": 5,
+   "ofertas": 12
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
