@@ -1,12 +1,13 @@
 {
- "quando": "2026-12-30T04:45:23Z",
+ "quando": "2026-12-30T05:00:27Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
- "paginas": 54,
- "ofertas": 30,
- "fotos": 30,
+ "paginas": 48,
+ "ofertas": 25,
+ "fotos": 25,
  "alertas": 0,
  "semResultado": [
+  "geladeira",
   "tv"
  ],
  "falhas": [
@@ -19,8 +20,8 @@
  "debug": {
   "geladeira": {
    "modelos": 3,
-   "modelosAchados": 3,
-   "ofertas": 15
+   "modelosAchados": 0,
+   "ofertas": 0
   },
   "microondas": {
    "modelos": 1,
@@ -34,7 +35,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
+   "hits": 38,
    "combinam": 5,
    "ofertas": 14
   },
@@ -44,8 +45,8 @@
    "ofertas": 18
   },
   "bi-cama-solteiro": {
-   "hits": 23,
-   "combinam": 23,
+   "hits": 22,
+   "combinam": 22,
    "ofertas": 15
   },
   "fogao-4-bocas": {
