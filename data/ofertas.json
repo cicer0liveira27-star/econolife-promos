@@ -1,9 +1,9 @@
 {
- "atualizadoEm": "2026-12-31T01:30:25Z",
+ "atualizadoEm": "2026-12-31T01:45:20Z",
  "status": {
-  "resumo": "29 ofertas de lojas confiáveis via Buscapé e Zoom",
+  "resumo": "0 ofertas de lojas confiáveis via Buscapé e Zoom",
   "produtosVerificados": 10,
-  "alertas": 1
+  "alertas": 0
  },
  "itens": {
   "geladeira": {
@@ -356,7 +356,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "lava-loucas": {
    "ofertas": [
@@ -691,7 +691,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "lavadora": {
    "ofertas": [
@@ -1026,7 +1026,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "microondas": {
    "ofertas": [
@@ -1365,7 +1365,7 @@
      "loja": "Magazine Luiza"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "tv": {
    "ofertas": [
@@ -1436,7 +1436,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "ventilador": {
    "ofertas": [
@@ -1736,7 +1736,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "forno-de-embutir-eletrico": {
    "ofertas": [
@@ -2034,7 +2034,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "bi-cama-solteiro": {
    "ofertas": [
@@ -2294,7 +2294,7 @@
      "loja": "Americanas"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "fogao-4-bocas": {
    "ofertas": [
@@ -2507,7 +2507,7 @@
      "loja": "Webcontinental"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   },
   "aquecedor-de-agua-a-gas": {
    "ofertas": [
@@ -2693,7 +2693,7 @@
      "loja": "Amazon"
     }
    ],
-   "ultimaBusca": "2026-12-31T01:30:25Z"
+   "ultimaBusca": "2026-12-31T01:45:20Z"
   }
  },
  "alertas": [
