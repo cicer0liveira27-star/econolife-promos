@@ -1,10 +1,10 @@
 {
- "quando": "2027-01-01T06:30:19Z",
+ "quando": "2027-01-01T06:45:16Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
- "ofertas": 27,
- "fotos": 27,
+ "ofertas": 26,
+ "fotos": 26,
  "alertas": 0,
  "semResultado": [
   "tv"
@@ -26,7 +26,8 @@
   "microondas": {
    "modelos": 1,
    "modelosAchados": 1,
-   "ofertas": 5
+   "ofertas": 5,
+   "barradasNaTrava": 2
   },
   "tv": {
    "hits": 0,
@@ -34,7 +35,7 @@
    "exemplos": []
   },
   "lavadora": {
-   "hits": 39,
+   "hits": 38,
    "combinam": 5,
    "ofertas": 14
   },
@@ -50,9 +51,9 @@
   },
   "fogao-4-bocas": {
    "hits": 38,
-   "combinam": 6,
-   "ofertas": 13,
-   "barradasNaTrava": 2
+   "combinam": 7,
+   "ofertas": 17,
+   "barradasNaTrava": 4
   },
   "aquecedor-de-agua-a-gas": {
    "hits": 18,
