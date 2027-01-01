@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T02:45:19Z",
+ "quando": "2027-01-01T03:00:22Z",
  "fonte": "https://www.buscape.com.br",
  "buscas": 51,
  "paginas": 53,
@@ -47,11 +47,11 @@
   "bi-cama-solteiro": {
    "hits": 23,
    "combinam": 23,
-   "ofertas": 14
+   "ofertas": 19
   },
   "fogao-4-bocas": {
    "hits": 38,
-   "combinam": 6,
+   "combinam": 7,
    "ofertas": 16,
    "barradasNaTrava": 4
   },
